@@ -132,3 +132,321 @@ body {
   background: #e07a86;
 }
 
+/* -------------------------------------------------------------
+   Realistic 3D Envelope & Paper-Unfold Entrance Gate
+-------------------------------------------------------------- */
+body.gate-locked {
+  overflow: hidden;
+  height: 100vh;
+}
+
+#invitation-gate {
+  transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 1s cubic-bezier(0.22, 1, 0.36, 1),
+              visibility 0.9s ease;
+}
+
+/* Warm Editorial Linen / Stone Surface for crisp contrast against ivory cotton envelope */
+#invitation-gate .gate-backdrop {
+  background:
+    radial-gradient(ellipse at 50% 46%, #f4ebe3 0%, #e7d9ce 48%, #d3c0b3 100%);
+}
+
+/* Subtle physical paper/linen surface grain */
+.gate-grain,
+.envelope-paper-grain,
+.letter-paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.gate-grain {
+  opacity: 0.55;
+  mix-blend-mode: multiply;
+}
+
+.envelope-paper-grain,
+.letter-paper-grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.75;
+  mix-blend-mode: multiply;
+}
+
+#invitation-gate.is-revealed {
+  opacity: 0;
+  transform: scale(1.04);
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.gate-caption {
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.is-opening-gate .gate-caption {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+.envelope-stage {
+  perspective: 1600px;
+}
+
+.envelope-wrapper {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  border-radius: 6px;
+}
+
+.envelope-wrapper:hover:not(.is-opening) {
+  transform: translateY(-3px);
+}
+
+/* Realistic Contact + Ambient Table Shadow */
+.envelope-shadow {
+  position: absolute;
+  left: 3%;
+  right: 3%;
+  bottom: -14px;
+  height: 30px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(64, 42, 34, 0.36) 0%, rgba(64, 42, 34, 0.14) 45%, rgba(64, 42, 34, 0) 75%);
+  filter: blur(8px);
+  transform: translate(4px, 4px);
+  transition: transform 0.8s ease, opacity 0.8s ease;
+  pointer-events: none;
+}
+
+.is-opening .envelope-shadow {
+  transform: translate(6px, 8px) scale(1.06);
+  opacity: 0.55;
+}
+
+/* Envelope Back & Luxury Patterned Interior */
+.envelope-back {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  background: linear-gradient(155deg, #fbf7f0 0%, #ede3d8 100%);
+  border: 1px solid #d7c7b9;
+  box-shadow:
+    0 22px 44px -10px rgba(58, 38, 30, 0.28),
+    0 6px 14px -2px rgba(58, 38, 30, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  overflow: hidden;
+}
+
+.envelope-lining {
+  position: absolute;
+  inset: 8px;
+  border-radius: 3px;
+  background-color: #ead5c3;
+  background-image:
+    radial-gradient(circle at 8px 8px, rgba(164, 114, 78, 0.16) 1px, transparent 1px),
+    linear-gradient(180deg, #f3e3d5 0%, #e4cbb6 100%);
+  background-size: 16px 16px, 100% 100%;
+  border: 1px solid rgba(176, 128, 92, 0.3);
+}
+
+.envelope-pocket-depth {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(68, 44, 34, 0.16) 0%, rgba(68, 44, 34, 0) 35%);
+  pointer-events: none;
+}
+
+/* Physical Folded Cotton Cardstock Invitation */
+.envelope-letter {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  top: 16px;
+  bottom: 14px;
+  z-index: 15;
+  border-radius: 4px;
+  background: #fffdf9;
+  border: 1px solid #d9c5b4;
+  box-shadow: 0 4px 12px rgba(58, 38, 30, 0.15);
+  perspective: 1100px;
+  transform-style: preserve-3d;
+  transform: translateY(10px) scale(0.95);
+  opacity: 0;
+  overflow: visible;
+  transition:
+    transform 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.42s,
+    opacity 0.22s ease 0.38s,
+    z-index 0.01s linear 0.42s,
+    box-shadow 1.05s ease 0.42s;
+}
+
+.letter-crease-top {
+  position: relative;
+  height: 52%;
+  background: linear-gradient(180deg, #fffdf8 0%, #f9f2e9 100%);
+  border-radius: 4px 4px 0 0;
+  transform-origin: bottom center;
+  transform: rotateX(-48deg);
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.65s;
+  backface-visibility: hidden;
+  padding: 6px 6px 0 6px;
+}
+
+.letter-fold-highlight {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.9), transparent);
+}
+
+.letter-crease-shadow {
+  position: relative;
+  height: 10px;
+  margin-top: -5px;
+  margin-bottom: -5px;
+  background: linear-gradient(180deg, rgba(110, 82, 66, 0.16) 0%, rgba(110, 82, 66, 0.05) 60%, transparent 100%);
+  opacity: 0.9;
+  transition: opacity 0.8s ease 0.75s;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.is-opening .letter-crease-shadow {
+  opacity: 0.18;
+}
+
+.letter-body {
+  position: relative;
+  height: 48%;
+  background: linear-gradient(180deg, #fdf8f1 0%, #fffdf8 100%);
+  border-radius: 0 0 4px 4px;
+  padding: 0 6px 6px 6px;
+}
+
+.letter-frame-outer,
+.letter-frame-outer-bottom {
+  height: 100%;
+  border-left: 1px solid rgba(196, 152, 114, 0.48);
+  border-right: 1px solid rgba(196, 152, 114, 0.48);
+}
+
+.letter-frame-outer {
+  border-top: 1px solid rgba(196, 152, 114, 0.48);
+  padding: 3px 3px 0 3px;
+}
+
+.letter-frame-outer-bottom {
+  border-bottom: 1px solid rgba(196, 152, 114, 0.48);
+  padding: 0 3px 3px 3px;
+}
+
+.letter-frame-inner,
+.letter-frame-inner-bottom {
+  border-left: 0.5px solid rgba(196, 152, 114, 0.35);
+  border-right: 0.5px solid rgba(196, 152, 114, 0.35);
+}
+
+.letter-frame-inner {
+  border-top: 0.5px solid rgba(196, 152, 114, 0.35);
+}
+
+.letter-frame-inner-bottom {
+  border-bottom: 0.5px solid rgba(196, 152, 114, 0.35);
+}
+
+/* Letter slides up out of pocket & unfolds smoothly */
+.is-opening .envelope-letter {
+  transform: translateY(-122px) scale(1.06);
+  opacity: 1;
+  box-shadow: 0 28px 54px -10px rgba(56, 36, 28, 0.32), 0 8px 18px rgba(56, 36, 28, 0.12);
+  z-index: 35;
+}
+
+.is-opening .letter-crease-top {
+  transform: rotateX(0deg);
+}
+
+/* Smooth paper expansion toward viewer */
+.is-unfolding .envelope-letter {
+  transform: translateY(-100px) scale(1.42);
+  transition: transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Front Pocket Folds */
+.envelope-pocket {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  border-radius: 6px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* 3D Top Euro-Flap */
+.envelope-flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64.6%;
+  z-index: 30;
+  transform-origin: top center;
+  transform-style: preserve-3d;
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1), z-index 0.05s linear 0.35s;
+  pointer-events: none;
+}
+
+.flap-front,
+.flap-back {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flap-back {
+  transform: rotateX(180deg);
+}
+
+.is-opening .envelope-flap {
+  transform: rotateX(180deg);
+  z-index: 10;
+}
+
+/* Hand-Poured Photorealistic Wax Seal (Static crisp lighting, subtle hover lift) */
+.wax-seal {
+  position: absolute;
+  left: 50%;
+  top: 56%;
+  transform: translate(-50%, -50%);
+  z-index: 40;
+  transition:
+    transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.32s ease 0.08s;
+  pointer-events: none;
+}
+
+.envelope-wrapper:hover:not(.is-opening) .wax-seal {
+  transform: translate(-50%, -52%) scale(1.04);
+}
+
+.is-opening .wax-seal {
+  transform: translate(-50%, -62%) scale(1.14);
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .envelope-flap,
+  .envelope-letter,
+  .letter-crease-top,
+  .letter-crease-shadow,
+  .wax-seal,
+  #invitation-gate {
+    transition-duration: 0.15s !important;
+    transition-delay: 0s !important;
+  }
+}
+
+
+

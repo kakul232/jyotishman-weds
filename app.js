@@ -11,7 +11,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initPetalCanvas();
   initCountdown();
   initRSVP();
-  initAmbientAudio();
+  const audioController = initAmbientAudio();
+  initInvitationGate(audioController);
   initScrollAnimations();
 });
 
@@ -460,63 +461,131 @@ function initAmbientAudio() {
     }
   }
 
+  function fadeInVolume(targetVol = 0.45, durationMs = 1200) {
+    audioElement.volume = 0.05;
+    const startTime = performance.now();
+    function step(now) {
+      const progress = Math.min((now - startTime) / durationMs, 1);
+      audioElement.volume = 0.05 + (targetVol - 0.05) * progress;
+      if (progress < 1 && !audioElement.paused) {
+        requestAnimationFrame(step);
+      }
+    }
+    requestAnimationFrame(step);
+  }
+
+  function startMusic({ fade = true } = {}) {
+    if (isPlaying) return Promise.resolve();
+    if (fade) {
+      audioElement.volume = 0.05;
+    } else {
+      audioElement.volume = 0.45;
+    }
+    return audioElement.play().then(() => {
+      isPlaying = true;
+      updateUI(true);
+      if (fade) fadeInVolume(0.45, 1400);
+    }).catch((err) => {
+      console.log('Audio play blocked by browser policy:', err);
+    });
+  }
+
   function togglePlay() {
     if (isPlaying) {
       audioElement.pause();
       isPlaying = false;
       updateUI(false);
     } else {
-      audioElement.play().then(() => {
-        isPlaying = true;
-        updateUI(true);
-      }).catch((err) => {
-        console.log("Audio play blocked by browser policy:", err);
-      });
+      startMusic({ fade: false });
     }
   }
 
   toggleBtn.addEventListener('click', togglePlay);
 
-  // 1. Try immediate autoplay (Works if user interacted or browser permits)
-  const playPromise = audioElement.play();
-  if (playPromise !== undefined) {
-    playPromise.then(() => {
-      isPlaying = true;
-      updateUI(true);
-    }).catch(() => {
-      // Modern browsers (Chrome/Safari/iOS/Android) block unmuted audio without gesture
-      isPlaying = false;
-      updateUI(false);
-    });
-  }
-
-  // 2. Play on user interaction across the window
-  // Note: Modern browsers (Chrome, Safari, iOS, Android) strictly disallow unmuted audio on pure 'scroll'
-  // events without a direct input gesture (click, pointerdown, touchstart, keydown).
-  // Therefore, we keep listening until an allowed gesture successfully starts playback.
-  const gestureEvents = ['pointerdown', 'touchstart', 'touchend', 'mousedown', 'keydown', 'click', 'scroll', 'wheel'];
-
-  const triggerAudioOnGesture = () => {
+  // Fallback gesture listener if user bypassed gate or paused & resumed
+  const gestureEvents = ['pointerdown', 'touchstart', 'keydown', 'click'];
+  const triggerAudioOnGesture = (e) => {
     if (isPlaying) return;
-
-    audioElement.play().then(() => {
-      isPlaying = true;
-      updateUI(true);
-      // Remove all event listeners only after play has successfully started!
-      gestureEvents.forEach(evt => {
-        window.removeEventListener(evt, triggerAudioOnGesture, true);
-        document.removeEventListener(evt, triggerAudioOnGesture, true);
-      });
-    }).catch((e) => {
-      // If browser rejects (e.g. scroll without gesture), do not remove listeners yet!
-      // Keep listeners active so next tap/click/touch will start the music.
-      console.log('Autoplay waiting for valid user gesture (tap/click):', e?.message || e);
+    // Let the envelope gate handle its own opening click cleanly
+    const gate = document.getElementById('invitation-gate');
+    if (gate && gate.style.display !== 'none' && !gate.classList.contains('is-revealed')) {
+      return;
+    }
+    startMusic({ fade: true }).then(() => {
+      if (isPlaying) {
+        gestureEvents.forEach(evt => {
+          window.removeEventListener(evt, triggerAudioOnGesture, true);
+          document.removeEventListener(evt, triggerAudioOnGesture, true);
+        });
+      }
     });
   };
 
   gestureEvents.forEach(evt => {
     window.addEventListener(evt, triggerAudioOnGesture, { capture: true, passive: true });
     document.addEventListener(evt, triggerAudioOnGesture, { capture: true, passive: true });
+  });
+
+  return { startMusic };
+}
+
+/* -------------------------------------------------------------
+   6. Realistic 3D Envelope & Paper-Unfold Entrance Gate
+-------------------------------------------------------------- */
+function initInvitationGate(audioController) {
+  const gate = document.getElementById('invitation-gate');
+  const envelope = document.getElementById('envelope-trigger');
+  if (!gate || !envelope) {
+    document.body.classList.remove('gate-locked');
+    return;
+  }
+
+  let hasOpened = false;
+
+  function openInvitation() {
+    if (hasOpened) return;
+    hasOpened = true;
+
+    // 1. Immediately start wedding music inside the user gesture
+    if (audioController && typeof audioController.startMusic === 'function') {
+      audioController.startMusic({ fade: true });
+    }
+
+    // 2. Break wax seal & open 3D envelope flap + slide & unfold inner paper
+    gate.classList.add('is-opening-gate');
+    envelope.classList.add('is-opening');
+
+    // 3. Unfold paper outward toward the viewer once crease flattens
+    setTimeout(() => {
+      envelope.classList.add('is-unfolding');
+    }, 1250);
+
+    // 4. Celebratory rose-gold confetti & reveal full wedding webpage
+    setTimeout(() => {
+      if (typeof window.confetti === 'function') {
+        window.confetti({
+          particleCount: 55,
+          spread: 75,
+          origin: { y: 0.52 },
+          colors: ['#e07a86', '#f4b6c1', '#d89f78', '#fff3ec']
+        });
+      }
+      gate.classList.add('is-revealed');
+      document.body.classList.remove('gate-locked');
+    }, 1650);
+
+    // 5. Remove gate from hit-testing once transition finishes
+    setTimeout(() => {
+      gate.style.display = 'none';
+    }, 2550);
+  }
+
+  envelope.addEventListener('click', openInvitation);
+  envelope.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      openInvitation();
+    }
   });
 }
 
