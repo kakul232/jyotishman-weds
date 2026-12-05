@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jyotishman &amp; Nitumoni — Assamese Gamosa Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --cotton-base: #faf7f1;
+      --cotton-warm: #f3ede2;
+      --cotton-shadow: #e6dfd2;
+      --red-weave: #d9141d;
+      --red-deep: #b80e16;
+      --red-stripe: #de3138;
+      --bg-gallery: #eae5dc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 28px 16px;
+      background: radial-gradient(circle at 50% 35%, #f2eee7 0%, var(--bg-gallery) 75%, #ded8cd 100%);
+    }
+
+    /* Portrait Gamosa Cloth Container (rotated 90deg from landscape photo) */
+    .gamosa-wrapper {
+      position: relative;
+      width: min(92vw, 500px);
+      max-width: 100%;
+      margin: auto 0;
+      aspect-ratio: 1 / 2.25;
+      container-type: inline-size;
+      display: flex;
+      flex-direction: column;
+      filter: drop-shadow(0 18px 34px rgba(45, 32, 24, 0.18))
+              drop-shadow(0 4px 10px rgba(45, 32, 24, 0.1));
+    }
+
+    /* Top & Bottom Handloom Cotton Fringe */
+    .fringe {
+      height: 12px;
+      width: 100%;
+      flex-shrink: 0;
+      background-image:
+        repeating-linear-gradient(
+          90deg,
+          rgba(246, 242, 234, 0.95) 0px,
+          rgba(246, 242, 234, 0.95) 2px,
+          transparent 2px,
+          transparent 3.5px,
+          rgba(232, 224, 210, 0.9) 3.5px,
+          rgba(232, 224, 210, 0.9) 5px,
+          transparent 5px,
+          transparent 7px
+        );
+    }
+
+    .fringe--top {
+      mask-image: linear-gradient(to top, rgba(0,0,0,1) 25%, rgba(0,0,0,0.2) 100%);
+      -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,1) 25%, rgba(0,0,0,0.2) 100%);
+    }
+
+    .fringe--bottom {
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 25%, rgba(0,0,0,0.2) 100%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 25%, rgba(0,0,0,0.2) 100%);
+    }
+
+    /* Main Woven Fabric Sheet */
+    .gamosa {
+      position: relative;
+      flex: 1;
+      width: 100%;
+      background-color: var(--cotton-base);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Subtle Handloom Cotton Warp & Weft Texture + Natural Soft Fold Shading */
+    .gamosa::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 20;
+      background-image:
+        /* Fine cotton weft (horizontal) */
+        repeating-linear-gradient(
+          0deg,
+          rgba(165, 148, 126, 0.055) 0px,
+          rgba(165, 148, 126, 0.055) 1px,
+          rgba(255, 255, 255, 0.14) 1px,
+          rgba(255, 255, 255, 0.14) 2px
+        ),
+        /* Fine cotton warp (vertical) */
+        repeating-linear-gradient(
+          90deg,
+          rgba(165, 148, 126, 0.055) 0px,
+          rgba(165, 148, 126, 0.055) 1px,
+          rgba(255, 255, 255, 0.1) 1px,
+          rgba(255, 255, 255, 0.1) 2px
+        ),
+        /* Gentle natural cloth fold highlights */
+        linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.16) 0%,
+          rgba(210, 198, 180, 0.06) 24%,
+          rgba(255, 255, 255, 0.14) 50%,
+          rgba(210, 198, 180, 0.07) 76%,
+          rgba(255, 255, 255, 0.12) 100%
+        ),
+        linear-gradient(
+          90deg,
+          rgba(0, 0, 0, 0.03) 0%,
+          transparent 4%,
+          rgba(255, 255, 255, 0.1) 50%,
+          transparent 96%,
+          rgba(0, 0, 0, 0.03) 100%
+        );
+    }
+
+    /* =========================================================
+       LEFT & RIGHT VERTICAL MULTI-LINE RED WOVEN BORDERS
+       (Rotated 90deg from top & bottom borders of the photo)
+       ========================================================= */
+    .side-border {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 11.2%;
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    .side-border--left {
+      left: 0;
+    }
+
+    .side-border--right {
+      right: 0;
+      transform: scaleX(-1);
+    }
+
+    /* Outer-to-inner multi-line stripe pattern */
+    .side-border__stripes {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to right,
+        transparent 0%,
+        transparent 3%,
+        /* Outer medium red stripe */
+        var(--red-stripe) 3%,
+        var(--red-stripe) 11%,
+        transparent 11%,
+        transparent 15%,
+        /* First group of 5 fine red pinstripes */
+        var(--red-stripe) 15%, var(--red-stripe) 17.5%,
+        transparent 17.5%, transparent 20%,
+        var(--red-stripe) 20%, var(--red-stripe) 22.5%,
+        transparent 22.5%, transparent 25%,
+        var(--red-stripe) 25%, var(--red-stripe) 27.5%,
+        transparent 27.5%, transparent 30%,
+        var(--red-stripe) 30%, var(--red-stripe) 32.5%,
+        transparent 32.5%, transparent 35%,
+        var(--red-stripe) 35%, var(--red-stripe) 37.5%,
+        transparent 37.5%, transparent 42%,
+        /* Second group of 5 fine red pinstripes */
+        var(--red-stripe) 42%, var(--red-stripe) 44.5%,
+        transparent 44.5%, transparent 47%,
+        var(--red-stripe) 47%, var(--red-stripe) 49.5%,
+        transparent 49.5%, transparent 52%,
+        var(--red-stripe) 52%, var(--red-stripe) 54.5%,
+        transparent 54.5%, transparent 57%,
+        var(--red-stripe) 57%, var(--red-stripe) 59.5%,
+        transparent 59.5%, transparent 62%,
+        var(--red-stripe) 62%, var(--red-stripe) 64.5%,
+        transparent 64.5%, transparent 70%,
+        /* Thick inner solid red stripe facing the white center */
+        var(--red-stripe) 70%,
+        var(--red-stripe) 98%,
+        transparent 98%
+      );
+      opacity: 0.88;
+    }
+
+    /* Fine horizontal white weft threads crossing the vertical red warp stripes */
+    .side-border__stripes::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(
+        0deg,
+        rgba(250, 247, 241, 0.42) 0px,
+        rgba(250, 247, 241, 0.42) 1px,
+        transparent 1px,
+        transparent 2.5px
+      );
+    }
+
+    /* =========================================================
+       HORIZONTAL BANDS (OUTER ENDS, PHOOL MOTIFS, BLANK CENTER)
+       ========================================================= */
+
+    /* Top & Bottom Outer White Cotton End Bands with subtle woven pinstripes */
+    .end-band {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 0.1935;
+      flex-shrink: 0;
+      z-index: 6;
+      background-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        transparent 16%,
+        rgba(211, 25, 34, 0.35) 16%, rgba(211, 25, 34, 0.35) 18.5%,
+        transparent 18.5%, transparent 22%,
+        rgba(211, 25, 34, 0.25) 22%, rgba(211, 25, 34, 0.25) 24%,
+        transparent 24%, transparent 44%,
+        rgba(211, 25, 34, 0.32) 44%, rgba(211, 25, 34, 0.32) 46.5%,
+        transparent 46.5%, transparent 50%,
+        rgba(211, 25, 34, 0.24) 50%, rgba(211, 25, 34, 0.24) 52%,
+        transparent 52%, transparent 73%,
+        rgba(211, 25, 34, 0.36) 73%, rgba(211, 25, 34, 0.36) 75.5%,
+        transparent 75.5%, transparent 79%,
+        rgba(211, 25, 34, 0.28) 79%, rgba(211, 25, 34, 0.28) 81%,
+        transparent 81%, transparent 100%
+      );
+    }
+
+    .end-band--bottom {
+      transform: scaleY(-1);
+    }
+
+    /* Top & Bottom Wide Ornamental Motif Bands (Phool / Aanchal) */
+    .phool-band {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 0.369;
+      flex-shrink: 0;
+      display: flex;
+      align-items: stretch;
+      z-index: 8;
+    }
+
+    /* Deep crimson corner intersections where Phool weft crosses side-border warp */
+    .phool-corner {
+      width: 11.2%;
+      flex-shrink: 0;
+      position: relative;
+      background: linear-gradient(
+        to right,
+        transparent 0%,
+        transparent 3%,
+        var(--red-deep) 3%, var(--red-deep) 11%,
+        rgba(250, 247, 241, 0.7) 11%, rgba(250, 247, 241, 0.7) 15%,
+        var(--red-deep) 15%, var(--red-deep) 17.5%,
+        rgba(250, 247, 241, 0.7) 17.5%, rgba(250, 247, 241, 0.7) 20%,
+        var(--red-deep) 20%, var(--red-deep) 22.5%,
+        rgba(250, 247, 241, 0.7) 22.5%, rgba(250, 247, 241, 0.7) 25%,
+        var(--red-deep) 25%, var(--red-deep) 27.5%,
+        rgba(250, 247, 241, 0.7) 27.5%, rgba(250, 247, 241, 0.7) 30%,
+        var(--red-deep) 30%, var(--red-deep) 32.5%,
+        rgba(250, 247, 241, 0.7) 32.5%, rgba(250, 247, 241, 0.7) 35%,
+        var(--red-deep) 35%, var(--red-deep) 37.5%,
+        rgba(250, 247, 241, 0.7) 37.5%, rgba(250, 247, 241, 0.7) 42%,
+        var(--red-deep) 42%, var(--red-deep) 44.5%,
+        rgba(250, 247, 241, 0.7) 44.5%, rgba(250, 247, 241, 0.7) 47%,
+        var(--red-deep) 47%, var(--red-deep) 49.5%,
+        rgba(250, 247, 241, 0.7) 49.5%, rgba(250, 247, 241, 0.7) 52%,
+        var(--red-deep) 52%, var(--red-deep) 54.5%,
+        rgba(250, 247, 241, 0.7) 54.5%, rgba(250, 247, 241, 0.7) 57%,
+        var(--red-deep) 57%, var(--red-deep) 59.5%,
+        rgba(250, 247, 241, 0.7) 59.5%, rgba(250, 247, 241, 0.7) 62%,
+        var(--red-deep) 62%, var(--red-deep) 64.5%,
+        rgba(250, 247, 241, 0.7) 64.5%, rgba(250, 247, 241, 0.7) 70%,
+        var(--red-deep) 70%, var(--red-deep) 98%,
+        transparent 98%
+      );
+    }
+
+    /* Subtle stitched selvedge rib along the corner intersection */
+    .phool-corner::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        repeating-linear-gradient(
+          0deg,
+          rgba(255, 255, 255, 0.18) 0px,
+          rgba(255, 255, 255, 0.18) 1.5px,
+          transparent 1.5px,
+          transparent 4px
+        ),
+        linear-gradient(
+          to right,
+          transparent 0%,
+          transparent 42%,
+          rgba(120, 8, 12, 0.35) 43%,
+          transparent 45%
+        );
+    }
+
+    .phool-corner--right {
+      transform: scaleX(-1);
+    }
+
+    .phool-center {
+      flex: 1;
+      min-width: 0;
+      position: relative;
+      background-color: var(--cotton-base);
+      overflow: hidden;
+    }
+
+    .phool-center svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Mirror the bottom Phool band so both face inward toward the white center */
+    .phool-band--bottom .phool-center svg {
+      transform: scaleY(-1);
+    }
+
+    /* Pure Blank White Cotton Center with Assamese Wedding Invitation */
+    .center-field {
+      flex: 1 0 auto;
+      width: 100%;
+      position: relative;
+      z-index: 2;
+      padding: clamp(6px, 2.8cqi, 15px) 13.2%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: "Noto Serif Bengali", "Cormorant Garamond", Georgia, serif;
+      color: #2d211d;
+    }
+
+    .invitation-card {
+      width: 100%;
+      flex: 1 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: clamp(3px, 0.9cqi, 6px);
+      text-align: center;
+      padding: clamp(6px, 2.6cqi, 14px);
+      border: 1px solid rgba(184, 14, 22, 0.22);
+      outline: 1px solid rgba(184, 14, 22, 0.1);
+      outline-offset: clamp(-4px, -0.8cqi, -3px);
+      background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.48) 0%, rgba(250, 247, 241, 0.12) 100%);
+    }
+
+    .inv-invocation {
+      font-size: clamp(7px, 2.4cqi, 12px);
+      font-weight: 600;
+      color: var(--red-deep);
+      letter-spacing: 0.04em;
+      line-height: 1.3;
+    }
+
+    .inv-title {
+      font-size: clamp(10px, 3.4cqi, 17px);
+      font-weight: 700;
+      color: #8f0b12;
+      letter-spacing: 0.03em;
+      line-height: 1.25;
+      margin-top: clamp(1px, 0.4cqi, 3px);
+    }
+
+    .inv-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(4px, 1.4cqi, 8px);
+      width: 72%;
+      margin: clamp(2px, 0.8cqi, 4px) auto;
+    }
+
+    .inv-divider__line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(184, 14, 22, 0.45), transparent);
+    }
+
+    .inv-divider__motif {
+      width: clamp(9px, 2.8cqi, 15px);
+      height: clamp(9px, 2.8cqi, 15px);
+      flex-shrink: 0;
+    }
+
+    .inv-salutation {
+      font-size: clamp(7px, 2.4cqi, 12px);
+      font-weight: 600;
+      color: #4a332d;
+      line-height: 1.3;
+    }
+
+    .inv-couple-block {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: clamp(1px, 0.5cqi, 3px);
+    }
+
+    .inv-lineage {
+      font-size: clamp(6.2px, 2.1cqi, 10.5px);
+      font-weight: 400;
+      color: #4d3b35;
+      line-height: 1.38;
+    }
+
+    .inv-name {
+      font-size: clamp(10.5px, 3.6cqi, 18px);
+      font-weight: 700;
+      color: var(--red-deep);
+      line-height: 1.25;
+      letter-spacing: 0.01em;
+    }
+
+    .inv-name--sub {
+      font-size: clamp(6.5px, 2.2cqi, 11px);
+      font-weight: 500;
+      color: #6b4b43;
+    }
+
+    .inv-connector {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: clamp(6.8px, 2.3cqi, 11.5px);
+      font-weight: 600;
+      color: #8f0b12;
+      margin: clamp(1px, 0.4cqi, 2px) 0;
+    }
+
+    .inv-connector::before,
+    .inv-connector::after {
+      content: "";
+      width: clamp(12px, 4cqi, 22px);
+      height: 1px;
+      background: rgba(184, 14, 22, 0.35);
+    }
+
+    .inv-prose {
+      font-size: clamp(6.2px, 2.12cqi, 10.6px);
+      line-height: 1.48;
+      color: #362823;
+      max-width: 98%;
+    }
+
+    .inv-prose strong {
+      color: #8f0b12;
+      font-weight: 600;
+    }
+
+    .inv-details-box {
+      width: 100%;
+      padding: clamp(5px, 1.8cqi, 9px) clamp(6px, 2.2cqi, 12px);
+      border-top: 1px solid rgba(184, 14, 22, 0.25);
+      border-bottom: 1px solid rgba(184, 14, 22, 0.25);
+      background-color: rgba(217, 20, 29, 0.032);
+      display: flex;
+      flex-direction: column;
+      gap: clamp(2px, 0.9cqi, 5px);
+    }
+
+    .inv-detail-row {
+      font-size: clamp(6.4px, 2.16cqi, 10.8px);
+      line-height: 1.38;
+      color: #2f221e;
+    }
+
+    .inv-detail-label {
+      font-weight: 700;
+      color: var(--red-deep);
+    }
+
+    .inv-detail-en {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(6.5px, 2.2cqi, 11px);
+      font-weight: 600;
+      color: #5b433c;
+      letter-spacing: 0.02em;
+    }
+
+    .inv-hosts {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: clamp(1.5px, 0.6cqi, 3px);
+    }
+
+    .inv-hosts__title {
+      font-size: clamp(6.4px, 2.16cqi, 10.8px);
+      font-weight: 700;
+      color: #8f0b12;
+    }
+
+    .inv-hosts__names {
+      font-size: clamp(6px, 2.04cqi, 10.2px);
+      line-height: 1.36;
+      color: #3a2b26;
+    }
+
+    .inv-contact {
+      font-size: clamp(5.8px, 1.96cqi, 9.8px);
+      color: #5c453e;
+      letter-spacing: 0.02em;
+    }
+
+    .inv-contact strong {
+      color: var(--red-deep);
+      font-weight: 600;
+    }
+
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      body {
+        background: none;
+        padding: 0;
+      }
+      .gamosa-wrapper {
+        width: 100%;
+        max-width: 440px;
+        margin: 0 auto;
+        filter: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="gamosa-wrapper" aria-label="Assamese Gamosa in Portrait Orientation">
+    <div class="fringe fringe--top" aria-hidden="true"></div>
+
+    <div class="gamosa">
+      <!-- Vertical Left & Right Woven Red Stripe Borders -->
+      <div class="side-border side-border--left" aria-hidden="true">
+        <div class="side-border__stripes"></div>
+      </div>
+      <div class="side-border side-border--right" aria-hidden="true">
+        <div class="side-border__stripes"></div>
+      </div>
+
+      <!-- Top Outer Cotton End -->
+      <div class="end-band end-band--top" aria-hidden="true"></div>
+
+      <!-- Top Ornamental Motif Band (Phool / Aanchal) -->
+      <section class="phool-band phool-band--top" aria-label="Top ornamental motif band">
+        <div class="phool-corner phool-corner--left" aria-hidden="true"></div>
+        <div class="phool-center">
+          <svg viewBox="0 0 800 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <!-- Diagonal woven twill hatching for the negative space -->
+              <pattern id="twill-hatch" width="6.5" height="6.5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+                <line x1="0" y1="0" x2="0" y2="6.5" stroke="#d9141d" stroke-width="1.45" stroke-opacity="0.58" />
+              </pattern>
+
+              <!-- Fine cross-hatch lattice for the oval medallions -->
+              <pattern id="oval-lattice" width="8.5" height="8.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="8.5" stroke="#d9141d" stroke-width="2.1" />
+                <line x1="0" y1="0" x2="8.5" y2="0" stroke="#d9141d" stroke-width="2.1" />
+              </pattern>
+
+              <!-- Reusable 7-lobed scalloped leaf cluster (palmette) -->
+              <g id="scallop-leaf">
+                <path d="M-21.5,0 C-21.5,-10 -15,-17 -11,-15 C-14,-20 -9,-27 -4,-23 C-5,-29 5,-29 4,-23 C9,-27 14,-20 11,-15 C15,-17 21.5,-10 21.5,0 Z" fill="#d9141d" />
+                <path d="M0,-2 L0,-22 M0,-6 L-9,-18 M0,-6 L9,-18 M0,-4 L-15,-10 M0,-4 L15,-10" stroke="#faf7f1" stroke-width="1.4" stroke-linecap="round" fill="none" />
+              </g>
+
+              <!-- Reusable 4-petal diamond floret -->
+              <g id="diamond-floret">
+                <path d="M0,-14 L5,-5 L14,0 L5,5 L0,14 L-5,5 L-14,0 L-5,-5 Z" fill="#d9141d" stroke="#faf7f1" stroke-width="2.5" stroke-linejoin="round" />
+                <path d="M0,-13 L4.5,-4.5 L13,0 L4.5,4.5 L0,13 L-4.5,4.5 L-13,0 L-4.5,-4.5 Z" fill="#d9141d" />
+                <circle cx="0" cy="0" r="2.5" fill="#faf7f1" />
+                <circle cx="0" cy="-16" r="2.1" fill="#d9141d" />
+                <circle cx="16" cy="0" r="2.1" fill="#d9141d" />
+                <circle cx="0" cy="16" r="2.1" fill="#d9141d" />
+                <circle cx="-16" cy="0" r="2.1" fill="#d9141d" />
+              </g>
+
+              <!-- Reusable Assamese Jaapi Motif (fuller, wider curved brim) -->
+              <g id="jaapi-motif">
+                <!-- White halo for crisp separation from hatched background -->
+                <path d="M-64,18 C-40,-18 -14,-38 0,-52 C14,-38 40,-18 64,18 C40,34 -40,34 -64,18 Z" fill="#faf7f1" stroke="#faf7f1" stroke-width="7" stroke-linejoin="round" />
+                <!-- Outer red Jaapi silhouette -->
+                <path d="M-62,17 C-38,-16 -13,-36 0,-50 C13,-36 38,-16 62,17 C38,32 -38,32 -62,17 Z" fill="#d9141d" />
+                <!-- Top finial tip -->
+                <path d="M-6,-48 L0,-59 L6,-48 Z" fill="#d9141d" />
+                <!-- Inner white dome cutout -->
+                <path d="M-50,14 C-29,-12 -10,-26 0,-36 C10,-26 29,-12 50,14 C28,24 -28,24 -50,14 Z" fill="#faf7f1" />
+                <!-- Decorative red inner dome -->
+                <path d="M-44,12 C-25,-10 -9,-22 0,-31 C9,-22 25,-10 44,12 C24,21 -24,21 -44,12 Z" fill="#d9141d" />
+                <!-- White ribs inside the Jaapi dome -->
+                <path d="M0,-30 L0,18 M-6,-24 L-19,17 M6,-24 L19,17 M-14,-16 L-35,14 M14,-16 L35,14" stroke="#faf7f1" stroke-width="2.3" stroke-linecap="round" fill="none" />
+                <!-- Curved lower rim band -->
+                <path d="M-48,14 Q0,26 48,14" stroke="#faf7f1" stroke-width="2.6" fill="none" />
+                <!-- Decorative dots along lower brim -->
+                <circle cx="-26" cy="22" r="2.2" fill="#faf7f1" />
+                <circle cx="-13" cy="24" r="2.2" fill="#faf7f1" />
+                <circle cx="0" cy="25" r="2.5" fill="#faf7f1" />
+                <circle cx="13" cy="24" r="2.2" fill="#faf7f1" />
+                <circle cx="26" cy="22" r="2.2" fill="#faf7f1" />
+              </g>
+
+              <!-- Reusable Cross-hatched Oval Medallion with Ring & Lush Scrolls -->
+              <g id="oval-medallion">
+                <ellipse cx="0" cy="4" rx="31" ry="42" fill="#faf7f1" stroke="#faf7f1" stroke-width="7" />
+                <circle cx="0" cy="-44" r="8.5" fill="#faf7f1" stroke="#faf7f1" stroke-width="4" />
+                <circle cx="0" cy="-44" r="8" fill="none" stroke="#d9141d" stroke-width="3.8" />
+                <ellipse cx="0" cy="4" rx="30" ry="41" fill="#d9141d" />
+                <ellipse cx="0" cy="4" rx="24.5" ry="34.5" fill="#faf7f1" />
+                <ellipse cx="0" cy="4" rx="21.5" ry="31" fill="url(#oval-lattice)" stroke="#d9141d" stroke-width="2.2" />
+                <!-- Flanking curved leaf tendrils -->
+                <path d="M-31,32 C-43,20 -45,-2 -35,-20 C-32,-12 -34,8 -27,22 Z" fill="#d9141d" />
+                <path d="M31,32 C43,20 45,-2 35,-20 C32,-12 34,8 27,22 Z" fill="#d9141d" />
+              </g>
+
+              <!-- Reusable Butterfly / Xophura Floral Motif -->
+              <g id="butterfly-motif">
+                <path d="M0,-36 C-18,-54 -54,-46 -56,-16 C-58,6 -36,16 -26,18 C-42,24 -48,46 -30,52 C-14,56 -4,38 0,26 C4,38 14,56 30,52 C48,46 42,24 26,18 C36,16 58,6 56,-16 C54,-46 18,-54 0,-36 Z" fill="#faf7f1" stroke="#faf7f1" stroke-width="7" stroke-linejoin="round" />
+                <!-- Upper Wings -->
+                <path d="M-4,-12 C-16,-48 -54,-44 -54,-15 C-54,6 -30,15 -6,10 Z" fill="#d9141d" />
+                <path d="M4,-12 C16,-48 54,-44 54,-15 C54,6 30,15 6,10 Z" fill="#d9141d" />
+                <!-- Lower Wings -->
+                <path d="M-5,12 C-32,14 -46,38 -28,50 C-12,55 -3,36 -2,20 Z" fill="#d9141d" />
+                <path d="M5,12 C32,14 46,38 28,50 C12,55 3,36 2,20 Z" fill="#d9141d" />
+                <!-- Wing inner decorative cutouts -->
+                <ellipse cx="-30" cy="-17" rx="12" ry="14" transform="rotate(-22 -30 -17)" fill="#faf7f1" />
+                <ellipse cx="-30" cy="-17" rx="6.5" ry="8" transform="rotate(-22 -30 -17)" fill="#d9141d" />
+                <ellipse cx="30" cy="-17" rx="12" ry="14" transform="rotate(22 30 -17)" fill="#faf7f1" />
+                <ellipse cx="30" cy="-17" rx="6.5" ry="8" transform="rotate(22 30 -17)" fill="#d9141d" />
+                <circle cx="-24" cy="31" r="7" fill="#faf7f1" />
+                <circle cx="-24" cy="31" r="3.2" fill="#d9141d" />
+                <circle cx="24" cy="31" r="7" fill="#faf7f1" />
+                <circle cx="24" cy="31" r="3.2" fill="#d9141d" />
+                <!-- Central Body & Antennae -->
+                <ellipse cx="0" cy="5" rx="6" ry="25" fill="#d9141d" stroke="#faf7f1" stroke-width="2.2" />
+                <path d="M-3,-20 C-9,-36 -18,-40 -24,-36 M3,-20 C9,-36 18,-40 24,-36" stroke="#d9141d" stroke-width="2.8" stroke-linecap="round" fill="none" />
+                <circle cx="-24" cy="-36" r="2.8" fill="#d9141d" />
+                <circle cx="24" cy="-36" r="2.8" fill="#d9141d" />
+              </g>
+
+              <!-- Reusable Lush Floral Palmette / Lotus Sprig -->
+              <g id="lotus-sprig">
+                <path d="M0,24 C-10,10 -24,6 -28,-8 C-18,-9 -9,-2 -5,6 C-11,-12 -8,-28 0,-34 C8,-28 11,-12 5,6 C9,-2 18,-9 28,-8 C24,6 10,10 0,24 Z" fill="#d9141d" stroke="#faf7f1" stroke-width="4" stroke-linejoin="round" />
+                <path d="M0,24 C-10,10 -24,6 -28,-8 C-18,-9 -9,-2 -5,6 C-11,-12 -8,-28 0,-34 C8,-28 11,-12 5,6 C9,-2 18,-9 28,-8 C24,6 10,10 0,24 Z" fill="#d9141d" />
+                <path d="M0,20 L0,-25 M-3,4 L-16,-4 M3,4 L16,-4" stroke="#faf7f1" stroke-width="1.8" stroke-linecap="round" />
+              </g>
+            </defs>
+
+            <!-- Background Diagonal Twill Hatching in the inner field -->
+            <rect x="0" y="34" width="800" height="152" fill="url(#twill-hatch)" />
+
+            <!-- Inner Field Motifs (Jaapi, Oval Medallions, Butterfly, Lotus Sprigs & Florets) -->
+            <g>
+              <use href="#jaapi-motif" transform="translate(64, 134) rotate(-32) scale(1.06)" />
+              <use href="#oval-medallion" transform="translate(154, 92) rotate(14) scale(1.02)" />
+              <use href="#lotus-sprig" transform="translate(216, 140) rotate(-26) scale(1.05)" />
+              <use href="#diamond-floret" transform="translate(238, 72) scale(0.95)" />
+              <use href="#jaapi-motif" transform="translate(306, 128) rotate(28) scale(1.05)" />
+              <use href="#butterfly-motif" transform="translate(405, 110) scale(1.1)" />
+              <use href="#diamond-floret" transform="translate(490, 68) scale(0.92)" />
+              <use href="#jaapi-motif" transform="translate(524, 136) rotate(-30) scale(1.05)" />
+              <use href="#lotus-sprig" transform="translate(596, 76) rotate(155) scale(1.05)" />
+              <use href="#oval-medallion" transform="translate(648, 120) rotate(-14) scale(1.02)" />
+              <use href="#diamond-floret" transform="translate(718, 148) scale(0.9)" />
+              <use href="#jaapi-motif" transform="translate(744, 88) rotate(34) scale(1.02)" />
+            </g>
+
+            <!-- Top & Bottom Separating Woven Ridges -->
+            <rect x="0" y="29" width="800" height="6" fill="#faf7f1" />
+            <line x1="0" y1="30" x2="800" y2="30" stroke="#d31922" stroke-width="2.5" />
+            <line x1="0" y1="34" x2="800" y2="34" stroke="#d31922" stroke-width="1.5" />
+
+            <rect x="0" y="185" width="800" height="6" fill="#faf7f1" />
+            <line x1="0" y1="186" x2="800" y2="186" stroke="#d31922" stroke-width="1.5" />
+            <line x1="0" y1="190" x2="800" y2="190" stroke="#d31922" stroke-width="2.5" />
+
+            <!-- Top Scalloped Leaf Border (18 repeating clusters) -->
+            <g transform="translate(0, 29)">
+              <use href="#scallop-leaf" x="22" />
+              <use href="#scallop-leaf" x="66.5" />
+              <use href="#scallop-leaf" x="111" />
+              <use href="#scallop-leaf" x="155.5" />
+              <use href="#scallop-leaf" x="200" />
+              <use href="#scallop-leaf" x="244.5" />
+              <use href="#scallop-leaf" x="289" />
+              <use href="#scallop-leaf" x="333.5" />
+              <use href="#scallop-leaf" x="378" />
+              <use href="#scallop-leaf" x="422.5" />
+              <use href="#scallop-leaf" x="467" />
+              <use href="#scallop-leaf" x="511.5" />
+              <use href="#scallop-leaf" x="556" />
+              <use href="#scallop-leaf" x="600.5" />
+              <use href="#scallop-leaf" x="645" />
+              <use href="#scallop-leaf" x="689.5" />
+              <use href="#scallop-leaf" x="734" />
+              <use href="#scallop-leaf" x="778.5" />
+            </g>
+
+            <!-- Bottom Scalloped Leaf Border (mirrored outward) -->
+            <g transform="translate(0, 191) scale(1, -1)">
+              <use href="#scallop-leaf" x="22" />
+              <use href="#scallop-leaf" x="66.5" />
+              <use href="#scallop-leaf" x="111" />
+              <use href="#scallop-leaf" x="155.5" />
+              <use href="#scallop-leaf" x="200" />
+              <use href="#scallop-leaf" x="244.5" />
+              <use href="#scallop-leaf" x="289" />
+              <use href="#scallop-leaf" x="333.5" />
+              <use href="#scallop-leaf" x="378" />
+              <use href="#scallop-leaf" x="422.5" />
+              <use href="#scallop-leaf" x="467" />
+              <use href="#scallop-leaf" x="511.5" />
+              <use href="#scallop-leaf" x="556" />
+              <use href="#scallop-leaf" x="600.5" />
+              <use href="#scallop-leaf" x="645" />
+              <use href="#scallop-leaf" x="689.5" />
+              <use href="#scallop-leaf" x="734" />
+              <use href="#scallop-leaf" x="778.5" />
+            </g>
+          </svg>
+        </div>
+        <div class="phool-corner phool-corner--right" aria-hidden="true"></div>
+      </section>
+
+      <!-- White Handloom Cotton Center with Assamese Wedding Invitation -->
+      <section class="center-field" aria-label="Assamese Wedding Invitation" lang="as">
+        <article class="invitation-card">
+          <header>
+            <p class="inv-invocation">॥ শ্রীশ্রী প্ৰজাপতয়ে নমঃ ॥</p>
+            <h1 class="inv-title">শুভ-বিবাহৰ নিমন্ত্ৰণী</h1>
+            <div class="inv-divider" aria-hidden="true">
+              <span class="inv-divider__line"></span>
+              <svg class="inv-divider__motif" viewBox="-18 -18 36 36">
+                <use href="#diamond-floret" />
+              </svg>
+              <span class="inv-divider__line"></span>
+            </div>
+          </header>
+
+          <p class="inv-salutation">সবিনয় নিবেদন,</p>
+
+          <div class="inv-couple-block">
+            <p class="inv-lineage">শ্ৰী দিলীপ কুমাৰ শৰ্মা আৰু শ্ৰী মৃণালিনী দেৱীৰ পুত্ৰ</p>
+            <h2 class="inv-name">
+              শ্ৰী জ্যোতিস্মান শৰ্মা <span class="inv-name--sub">(বুবা)</span>
+            </h2>
+            <span class="inv-connector">আৰু</span>
+            <h2 class="inv-name">
+              শ্ৰীনিতুমণি শৰ্মা <span class="inv-name--sub">(জান)</span>
+            </h2>
+            <p class="inv-lineage">
+              হাজো নিবাসী শ্ৰীযুত সুৰেশ শৰ্মা আৰু শ্ৰীযুতা নিৰ্মালী শৰ্মাৰ জ্যেষ্ঠা কন্যা
+            </p>
+          </div>
+
+          <p class="inv-prose">
+            অহা <strong>১৯ ফাগুণ, বৃহস্পতিবাৰে (ইং ৪ মাৰ্চ, ২০২৭)</strong> শুভ-বিবাহৰ দিন ধাৰ্য্য কৰা হৈছে।
+            উক্তদিনা স-পৰিয়ালে উপস্থিত থাকি দৰা-কইনাক আশীৰ্বাদ দিবলৈ সাদৰেৰে নিমন্ত্ৰণী শৰাই আগবঢ়ালোঁ।
+          </p>
+
+          <div class="inv-details-box">
+            <p class="inv-detail-row">
+              <span class="inv-detail-label">তাৰিখঃ</span> ১৯ ফাগুণ (৪ মাৰ্চ, ২০২৭), বৃহস্পতিবাৰ
+              <br />
+              <span class="inv-detail-en">Thursday, March 4, 2027</span>
+            </p>
+            <p class="inv-detail-row">
+              <span class="inv-detail-label">সময়ঃ</span> সন্ধিয়া ৮:৩০ বজাৰ পৰা (বৰযাত্ৰী যাত্ৰা ও বিবাহ)
+            </p>
+            <p class="inv-detail-row">
+              <span class="inv-detail-label">বিবাহস্থলীঃ</span> নিজ-বাসভৱন, খাৰজাৰা গছৰতল চ'ক,<br />
+              গোপাল বজাৰ, জিলাঃ নলবাৰী (অসম) — ৭৮১৩৫৩
+            </p>
+          </div>
+
+          <footer class="inv-hosts">
+            <p class="inv-hosts__title">বিনয়াবনত পৰিয়ালবৰ্গঃ</p>
+            <p class="inv-hosts__names">
+              শ্ৰীভাৰতী প্ৰীয়া দেৱী (আইতা), শ্ৰী দিলীপ কুমাৰ শৰ্মা, শ্ৰী মৃণালিনী দেৱী ও সমূহ শৰ্মা পৰিয়াল
+            </p>
+            <p class="inv-contact">
+              <strong>দূৰভাষঃ</strong> ৯৮৫৯৪৭৬৫৮৩ • ৮৮৭৬৫৬৯৯১১ • ৯৮৭১২২৯৫৯৯
+            </p>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Bottom Ornamental Motif Band (Phool / Aanchal, mirrored inward) -->
+      <section class="phool-band phool-band--bottom" aria-label="Bottom ornamental motif band">
+        <div class="phool-corner phool-corner--left" aria-hidden="true"></div>
+        <div class="phool-center">
+          <svg viewBox="0 0 800 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="34" width="800" height="152" fill="url(#twill-hatch)" />
+            <g>
+              <use href="#jaapi-motif" transform="translate(64, 134) rotate(-32) scale(1.06)" />
+              <use href="#oval-medallion" transform="translate(154, 92) rotate(14) scale(1.02)" />
+              <use href="#lotus-sprig" transform="translate(216, 140) rotate(-26) scale(1.05)" />
+              <use href="#diamond-floret" transform="translate(238, 72) scale(0.95)" />
+              <use href="#jaapi-motif" transform="translate(306, 128) rotate(28) scale(1.05)" />
+              <use href="#butterfly-motif" transform="translate(405, 110) scale(1.1)" />
+              <use href="#diamond-floret" transform="translate(490, 68) scale(0.92)" />
+              <use href="#jaapi-motif" transform="translate(524, 136) rotate(-30) scale(1.05)" />
+              <use href="#lotus-sprig" transform="translate(596, 76) rotate(155) scale(1.05)" />
+              <use href="#oval-medallion" transform="translate(648, 120) rotate(-14) scale(1.02)" />
+              <use href="#diamond-floret" transform="translate(718, 148) scale(0.9)" />
+              <use href="#jaapi-motif" transform="translate(744, 88) rotate(34) scale(1.02)" />
+            </g>
+            <rect x="0" y="29" width="800" height="6" fill="#faf7f1" />
+            <line x1="0" y1="30" x2="800" y2="30" stroke="#d31922" stroke-width="2.5" />
+            <line x1="0" y1="34" x2="800" y2="34" stroke="#d31922" stroke-width="1.5" />
+            <rect x="0" y="185" width="800" height="6" fill="#faf7f1" />
+            <line x1="0" y1="186" x2="800" y2="186" stroke="#d31922" stroke-width="1.5" />
+            <line x1="0" y1="190" x2="800" y2="190" stroke="#d31922" stroke-width="2.5" />
+            <g transform="translate(0, 29)">
+              <use href="#scallop-leaf" x="22" /><use href="#scallop-leaf" x="66.5" /><use href="#scallop-leaf" x="111" />
+              <use href="#scallop-leaf" x="155.5" /><use href="#scallop-leaf" x="200" /><use href="#scallop-leaf" x="244.5" />
+              <use href="#scallop-leaf" x="289" /><use href="#scallop-leaf" x="333.5" /><use href="#scallop-leaf" x="378" />
+              <use href="#scallop-leaf" x="422.5" /><use href="#scallop-leaf" x="467" /><use href="#scallop-leaf" x="511.5" />
+              <use href="#scallop-leaf" x="556" /><use href="#scallop-leaf" x="600.5" /><use href="#scallop-leaf" x="645" />
+              <use href="#scallop-leaf" x="689.5" /><use href="#scallop-leaf" x="734" /><use href="#scallop-leaf" x="778.5" />
+            </g>
+            <g transform="translate(0, 191) scale(1, -1)">
+              <use href="#scallop-leaf" x="22" /><use href="#scallop-leaf" x="66.5" /><use href="#scallop-leaf" x="111" />
+              <use href="#scallop-leaf" x="155.5" /><use href="#scallop-leaf" x="200" /><use href="#scallop-leaf" x="244.5" />
+              <use href="#scallop-leaf" x="289" /><use href="#scallop-leaf" x="333.5" /><use href="#scallop-leaf" x="378" />
+              <use href="#scallop-leaf" x="422.5" /><use href="#scallop-leaf" x="467" /><use href="#scallop-leaf" x="511.5" />
+              <use href="#scallop-leaf" x="556" /><use href="#scallop-leaf" x="600.5" /><use href="#scallop-leaf" x="645" />
+              <use href="#scallop-leaf" x="689.5" /><use href="#scallop-leaf" x="734" /><use href="#scallop-leaf" x="778.5" />
+            </g>
+          </svg>
+        </div>
+        <div class="phool-corner phool-corner--right" aria-hidden="true"></div>
+      </section>
+
+      <!-- Bottom Outer Cotton End -->
+      <div class="end-band end-band--bottom" aria-hidden="true"></div>
+    </div>
+
+    <div class="fringe fringe--bottom" aria-hidden="true"></div>
+  </main>
+</body>
+</html>
