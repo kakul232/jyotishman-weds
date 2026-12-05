@@ -540,47 +540,159 @@ function initInvitationGate(audioController) {
     return;
   }
 
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let hasOpened = false;
+  let rotX = 0;
+  let rotY = 0;
+  let isDragging = false;
+  let autoRotatePaused = false;
+  let startX = 0;
+  let startY = 0;
+  let startRotX = 0;
+  let startRotY = 0;
+  let dragDist = 0;
+  let suppressClick = false;
+  let rafId = null;
+  let lastTime = null;
+
+  function isFlippedToBack(angleX, angleY) {
+    const xNorm = ((angleX % 360) + 360) % 360;
+    const yNorm = ((angleY % 360) + 360) % 360;
+    const xBack = xNorm > 90 && xNorm < 270;
+    const yBack = yNorm > 90 && yNorm < 270;
+    return xBack !== yBack;
+  }
+
+  function applyTransform() {
+    envelope.style.transform = `rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+  }
+
+  // Minimal, slow 3D auto-rotate showcase (pauses on drag or open)
+  function animateAutoRotate(now) {
+    if (hasOpened || prefersReducedMotion) return;
+    if (lastTime === null) lastTime = now;
+    const dt = Math.min(now - lastTime, 50);
+    lastTime = now;
+
+    if (!isDragging && !autoRotatePaused) {
+      envelope.classList.add('is-auto-rotating');
+      rotY = (rotY + dt * 0.022) % 360;
+      const targetX = Math.round(rotX / 360) * 360 + Math.sin(now * 0.0012) * 3.5;
+      rotX += (targetX - rotX) * 0.05;
+      applyTransform();
+    }
+    rafId = requestAnimationFrame(animateAutoRotate);
+  }
+
+  if (!prefersReducedMotion) {
+    rafId = requestAnimationFrame(animateAutoRotate);
+  }
 
   function openInvitation() {
     if (hasOpened) return;
     hasOpened = true;
+    if (rafId) cancelAnimationFrame(rafId);
+    envelope.classList.remove('is-auto-rotating', 'is-dragging');
 
     // 1. Immediately start wedding music inside the user gesture
     if (audioController && typeof audioController.startMusic === 'function') {
       audioController.startMusic({ fade: true });
     }
 
-    // 2. Break wax seal & open 3D envelope flap + slide & unfold inner paper
-    gate.classList.add('is-opening-gate');
-    envelope.classList.add('is-opening');
+    const wasBack = isFlippedToBack(rotX, rotY);
+    // Return smoothly to upright front-facing 0° before opening flaps
+    rotX = Math.round(rotX / 360) * 360;
+    rotY = Math.round(rotY / 360) * 360;
+    applyTransform();
 
-    // 3. Unfold paper outward toward the viewer once crease flattens
-    setTimeout(() => {
-      envelope.classList.add('is-unfolding');
-    }, 1250);
+    const openDelay = wasBack ? 360 : 120;
 
-    // 4. Celebratory rose-gold confetti & reveal full wedding webpage
     setTimeout(() => {
-      if (typeof window.confetti === 'function') {
-        window.confetti({
-          particleCount: 55,
-          spread: 75,
-          origin: { y: 0.52 },
-          colors: ['#c9a24b', '#e8d7b0', '#d9b5bc', '#6e7e5c']
-        });
-      }
-      gate.classList.add('is-revealed');
-      document.body.classList.remove('gate-locked');
-    }, 1650);
+      // 2. Lift medallion & open 3D gatefold flaps + slide & unfold inner paper
+      gate.classList.add('is-opening-gate');
+      envelope.classList.add('is-opening');
 
-    // 5. Remove gate from hit-testing once transition finishes
-    setTimeout(() => {
-      gate.style.display = 'none';
-    }, 2550);
+      // 3. Unfold paper outward toward the viewer once crease flattens
+      setTimeout(() => {
+        envelope.classList.add('is-unfolding');
+      }, 2150);
+
+      // 4. Celebratory antique-gold confetti & reveal full wedding webpage
+      setTimeout(() => {
+        if (typeof window.confetti === 'function') {
+          window.confetti({
+            particleCount: 55,
+            spread: 75,
+            origin: { y: 0.52 },
+            colors: ['#c9a24b', '#e8d7b0', '#d9b5bc', '#6e7e5c']
+          });
+        }
+        gate.classList.add('is-revealed');
+        document.body.classList.remove('gate-locked');
+      }, 2950);
+
+      // 5. Remove gate from hit-testing once transition finishes
+      setTimeout(() => {
+        gate.style.display = 'none';
+      }, 4200);
+    }, openDelay);
   }
 
-  envelope.addEventListener('click', openInvitation);
+  envelope.addEventListener('pointerdown', (e) => {
+    if (hasOpened || e.button > 0) return;
+    isDragging = true;
+    autoRotatePaused = true;
+    suppressClick = false;
+    dragDist = 0;
+    startX = e.clientX;
+    startY = e.clientY;
+    startRotX = rotX;
+    startRotY = rotY;
+    envelope.classList.remove('is-auto-rotating');
+    envelope.classList.add('is-dragging');
+    if (envelope.setPointerCapture) {
+      envelope.setPointerCapture(e.pointerId);
+    }
+  });
+
+  envelope.addEventListener('pointermove', (e) => {
+    if (!isDragging || hasOpened) return;
+    const dx = e.clientX - startX;
+    const dy = e.clientY - startY;
+    dragDist = Math.max(dragDist, Math.hypot(dx, dy));
+    rotY = startRotY + dx * 0.55;
+    rotX = startRotX - dy * 0.55;
+    applyTransform();
+  });
+
+  function finishDrag() {
+    if (!isDragging) return;
+    isDragging = false;
+    envelope.classList.remove('is-dragging');
+    if (dragDist >= 8) {
+      suppressClick = true;
+      rotX = Math.round(rotX / 180) * 180;
+      rotY = Math.round(rotY / 180) * 180;
+      applyTransform();
+      setTimeout(() => {
+        if (!isDragging && !hasOpened) autoRotatePaused = false;
+      }, 1800);
+    } else {
+      autoRotatePaused = false;
+    }
+  }
+
+  envelope.addEventListener('pointerup', finishDrag);
+  envelope.addEventListener('pointercancel', finishDrag);
+
+  envelope.addEventListener('click', () => {
+    if (suppressClick) {
+      suppressClick = false;
+      return;
+    }
+    openInvitation();
+  });
+
   envelope.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
