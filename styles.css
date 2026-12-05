@@ -146,10 +146,83 @@ body.gate-locked {
               visibility 0.9s ease;
 }
 
-/* Warm Editorial Linen / Stone Surface for crisp contrast against ivory cotton envelope */
+/* Warm Editorial Linen / Cream Surface matching og-preview.jpg */
 #invitation-gate .gate-backdrop {
   background:
-    radial-gradient(ellipse at 50% 46%, #f4ebe3 0%, #e7d9ce 48%, #d3c0b3 100%);
+    radial-gradient(ellipse at 50% 46%, #f8f4ed 0%, #ede6da 52%, #ded4c4 100%);
+}
+
+/* Soft Blush Rose Petals Peeking Behind the Envelope */
+.gate-petal {
+  position: absolute;
+  width: 68px;
+  height: 56px;
+  pointer-events: none;
+  z-index: 1;
+  filter: drop-shadow(0 6px 12px rgba(72, 48, 42, 0.14));
+  transition: opacity 0.55s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gate-petal--tl {
+  top: -28px;
+  left: 14%;
+  transform: rotate(-22deg);
+}
+
+.gate-petal--tr {
+  top: -28px;
+  right: 10%;
+  transform: rotate(28deg) scale(0.92);
+}
+
+.gate-petal--mr {
+  top: 40%;
+  right: -34px;
+  transform: rotate(78deg) scale(0.95);
+}
+
+.gate-petal--bl {
+  bottom: -28px;
+  left: 9%;
+  transform: rotate(-34deg) scale(1.04);
+}
+
+.gate-petal--br {
+  bottom: -30px;
+  right: 13%;
+  transform: rotate(20deg) scale(0.9);
+}
+
+.is-opening-gate .gate-petal {
+  opacity: 0;
+  transform: scale(1.12);
+}
+
+@media (min-width: 640px) {
+  .gate-petal {
+    width: 86px;
+    height: 70px;
+  }
+
+  .gate-petal--tl {
+    top: -34px;
+  }
+
+  .gate-petal--tr {
+    top: -34px;
+  }
+
+  .gate-petal--mr {
+    right: -42px;
+  }
+
+  .gate-petal--bl {
+    bottom: -34px;
+  }
+
+  .gate-petal--br {
+    bottom: -36px;
+  }
 }
 
 /* Subtle physical paper/linen surface grain */
@@ -194,6 +267,8 @@ body.gate-locked {
 }
 
 .envelope-wrapper {
+  position: relative;
+  z-index: 10;
   transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
   border-radius: 6px;
 }
@@ -383,13 +458,131 @@ body.gate-locked {
   pointer-events: none;
 }
 
+/* Rose-Gold Filigree Corner Flourishes (matching og-preview.jpg) */
+.envelope-corner {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  pointer-events: none;
+  z-index: 3;
+  opacity: 0.92;
+}
+
+.envelope-corner--tl {
+  top: 7px;
+  left: 7px;
+}
+
+.envelope-corner--tr {
+  top: 7px;
+  right: 7px;
+}
+
+.envelope-corner--bl {
+  bottom: 7px;
+  left: 7px;
+}
+
+.envelope-corner--br {
+  bottom: 7px;
+  right: 7px;
+}
+
+@media (min-width: 640px) {
+  .envelope-corner {
+    width: 54px;
+    height: 54px;
+  }
+
+  .envelope-corner--tl {
+    top: 9px;
+    left: 9px;
+  }
+
+  .envelope-corner--tr {
+    top: 9px;
+    right: 9px;
+  }
+
+  .envelope-corner--bl {
+    bottom: 9px;
+    left: 9px;
+  }
+
+  .envelope-corner--br {
+    bottom: 9px;
+    right: 9px;
+  }
+}
+
+/* Envelope Front Typography (matching og-preview.jpg) */
+.envelope-front-text {
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  bottom: 11%;
+  z-index: 4;
+  text-align: center;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.envelope-front-kicker {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 8.5px;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #3d322c;
+  margin-bottom: 2px;
+}
+
+.envelope-front-names {
+  font-size: 27px;
+  line-height: 1.15;
+  color: #2b211c;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.envelope-front-date {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 10.5px;
+  font-weight: 500;
+  color: #3d322c;
+  letter-spacing: 0.03em;
+  margin-top: 3px;
+}
+
+@media (min-width: 640px) {
+  .envelope-front-text {
+    bottom: 12%;
+  }
+
+  .envelope-front-kicker {
+    font-size: 10.5px;
+    margin-bottom: 3px;
+  }
+
+  .envelope-front-names {
+    font-size: 36px;
+  }
+
+  .envelope-front-date {
+    font-size: 13px;
+    margin-top: 4px;
+  }
+}
+
 /* 3D Top Euro-Flap */
 .envelope-flap {
   position: absolute;
   top: 0;
   left: 0;
   right: 0;
-  height: 64.6%;
+  height: 43%;
   z-index: 30;
   transform-origin: top center;
   transform-style: preserve-3d;
@@ -414,11 +607,11 @@ body.gate-locked {
   z-index: 10;
 }
 
-/* Hand-Poured Photorealistic Wax Seal (Static crisp lighting, subtle hover lift) */
+/* Hand-Poured Crimson Wax Seal + Flanking Gold Sprigs */
 .wax-seal {
   position: absolute;
   left: 50%;
-  top: 56%;
+  top: 34%;
   transform: translate(-50%, -50%);
   z-index: 40;
   transition:

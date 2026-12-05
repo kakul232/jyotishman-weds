@@ -65,19 +65,91 @@
     <div class="gate-grain absolute inset-0 pointer-events-none"></div>
 
     <!-- Top Sacred Header -->
-    <div class="gate-caption relative z-10 text-center mb-7 sm:mb-9 space-y-1.5">
+    <div class="gate-caption relative z-10 text-center mb-6 sm:mb-8 space-y-1.5">
       <p class="font-serif-title text-base sm:text-lg text-[#8c1d2e] font-semibold tracking-wider drop-shadow-sm">
         ॥ শ্রীশ্রী প্ৰজাপতয়ে নমঃ ॥
       </p>
       <p class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-[#5e524c] font-medium">
-        A Wedding Invitation For You
+        Tap Envelope To Open
       </p>
     </div>
 
     <!-- 3D Envelope Stage -->
     <div class="envelope-stage relative z-10">
+      <!-- Soft Blush Rose Petals Peeking Behind the Envelope (matching og-preview.jpg) -->
+      <svg class="gate-petal gate-petal--tl" viewBox="0 0 100 80" aria-hidden="true">
+        <defs>
+          <linearGradient id="petal-grad-1" x1="15%" y1="10%" x2="85%" y2="90%">
+            <stop offset="0%" stop-color="#fbe9eb" />
+            <stop offset="45%" stop-color="#f2cdd2" />
+            <stop offset="85%" stop-color="#e3a8b1" />
+            <stop offset="100%" stop-color="#d48e98" />
+          </linearGradient>
+          <linearGradient id="petal-grad-2" x1="80%" y1="15%" x2="20%" y2="85%">
+            <stop offset="0%" stop-color="#fae5e8" />
+            <stop offset="55%" stop-color="#efc3c9" />
+            <stop offset="100%" stop-color="#dc9aa4" />
+          </linearGradient>
+        </defs>
+        <path d="M 18,62 C 6,46 8,22 26,12 C 46,2 76,6 88,22 C 96,34 86,56 66,68 C 46,78 28,74 18,62 Z"
+          fill="url(#petal-grad-1)" opacity="0.94" />
+        <path d="M 24,56 C 36,44 58,36 78,24" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="1.2"
+          stroke-linecap="round" />
+      </svg>
+      <svg class="gate-petal gate-petal--tr" viewBox="0 0 100 80" aria-hidden="true">
+        <path d="M 14,48 C 8,26 24,8 48,8 C 72,8 92,24 88,46 C 84,66 56,74 34,68 C 22,64 18,58 14,48 Z"
+          fill="url(#petal-grad-2)" opacity="0.92" />
+        <path d="M 26,54 C 42,42 60,34 76,26" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.1"
+          stroke-linecap="round" />
+      </svg>
+      <svg class="gate-petal gate-petal--mr" viewBox="0 0 100 80" aria-hidden="true">
+        <path d="M 16,38 C 16,18 36,6 60,10 C 82,14 94,34 86,54 C 78,72 50,74 30,64 C 20,58 16,48 16,38 Z"
+          fill="url(#petal-grad-1)" opacity="0.9" />
+      </svg>
+      <svg class="gate-petal gate-petal--bl" viewBox="0 0 100 80" aria-hidden="true">
+        <path d="M 12,42 C 8,20 28,6 54,10 C 78,14 92,34 84,54 C 76,72 46,74 26,64 C 16,58 14,50 12,42 Z"
+          fill="url(#petal-grad-2)" opacity="0.94" />
+        <path d="M 24,52 C 42,44 62,38 76,30" fill="none" stroke="rgba(255,255,255,0.42)" stroke-width="1.1"
+          stroke-linecap="round" />
+      </svg>
+      <svg class="gate-petal gate-petal--br" viewBox="0 0 100 80" aria-hidden="true">
+        <path d="M 16,50 C 10,30 24,10 48,8 C 72,6 92,22 88,44 C 84,64 58,74 34,68 C 22,64 18,58 16,50 Z"
+          fill="url(#petal-grad-1)" opacity="0.9" />
+      </svg>
+
+      <!-- Shared Reusable Rose-Gold Corner Filigree Definition -->
+      <svg class="hidden" aria-hidden="true">
+        <defs>
+          <g id="og-corner-filigree">
+            <!-- Outer L-shaped hairline frame -->
+            <path d="M 2,54 L 2,2 L 54,2" fill="none" stroke="#c3927e" stroke-width="1.15" stroke-linecap="round" />
+            <!-- Main sweeping scroll -->
+            <path d="M 6,42 C 6,22 18,8 42,6" fill="none" stroke="#c3927e" stroke-width="1.1" />
+            <path d="M 6,34 C 12,24 22,14 34,8" fill="none" stroke="#c3927e" stroke-width="0.95" />
+            <!-- Inner corner curl -->
+            <path d="M 6,6 C 14,6 18,12 14,18 C 11,22 6,19 8,14" fill="none" stroke="#c3927e" stroke-width="1" />
+            <!-- Upper horizontal flourish & curls -->
+            <path d="M 16,6 C 24,14 34,14 40,9 C 43,7 41,3 37,5" fill="none" stroke="#c3927e" stroke-width="0.95" />
+            <path d="M 28,12 C 34,20 44,18 48,12" fill="none" stroke="#c3927e" stroke-width="0.85" />
+            <!-- Left vertical flourish & curls -->
+            <path d="M 6,16 C 14,24 14,34 9,40 C 7,43 3,41 5,37" fill="none" stroke="#c3927e" stroke-width="0.95" />
+            <path d="M 12,28 C 20,34 18,44 12,48" fill="none" stroke="#c3927e" stroke-width="0.85" />
+            <!-- Diagonal botanical leaf accents -->
+            <path d="M 15,15 C 21,15 26,20 26,26 C 20,26 15,21 15,15 Z" fill="none" stroke="#c3927e"
+              stroke-width="0.9" />
+            <path d="M 24,10 C 29,12 31,17 28,21 C 23,19 22,14 24,10 Z" fill="none" stroke="#c3927e"
+              stroke-width="0.85" />
+            <path d="M 10,24 C 12,29 17,31 21,28 C 19,23 14,22 10,24 Z" fill="none" stroke="#c3927e"
+              stroke-width="0.85" />
+            <circle cx="30" cy="30" r="1.2" fill="#c3927e" />
+            <circle cx="48" cy="6" r="1.1" fill="#c3927e" />
+            <circle cx="6" cy="48" r="1.1" fill="#c3927e" />
+          </g>
+        </defs>
+      </svg>
+
       <div id="envelope-trigger"
-        class="envelope-wrapper relative w-[310px] h-[206px] sm:w-[390px] sm:h-[260px] cursor-pointer focus:outline-none"
+        class="envelope-wrapper relative w-[320px] h-[206px] sm:w-[440px] sm:h-[264px] cursor-pointer focus:outline-none"
         role="button" tabindex="0" aria-label="Open wedding invitation envelope and play music">
 
         <!-- Multi-layered Studio Contact & Ambient Shadow -->
@@ -96,11 +168,11 @@
           <div class="letter-crease-top">
             <div class="letter-frame-outer">
               <div class="letter-frame-inner flex flex-col items-center justify-center text-center px-4 py-2 h-full">
-                <span class="text-[9px] sm:text-[10px] uppercase tracking-[0.3em] text-[#9b6a46] font-semibold">
-                  Save The Date
+                <span class="text-[9px] sm:text-[10px] uppercase tracking-[0.28em] text-[#5e4c43] font-medium">
+                  Wedding Invitation
                 </span>
-                <h2 class="font-serif-title text-xl sm:text-[26px] font-semibold text-[#2d2522] mt-1 leading-tight">
-                  Jyotishman <span class="font-script text-[#9e2a3b] font-normal px-0.5">&amp;</span> Nitumoni
+                <h2 class="font-script text-2xl sm:text-[32px] font-normal text-[#2b211c] mt-1 leading-tight">
+                  Jyotishman &amp; Nitumoni
                 </h2>
               </div>
             </div>
@@ -116,10 +188,10 @@
               <div
                 class="letter-frame-inner-bottom flex flex-col items-center justify-center text-center px-4 py-2 h-full">
                 <p class="font-serif-title text-xs sm:text-sm font-medium text-[#3d332f] tracking-wide">
-                  Thursday, March 4, 2027
+                  Thursday, March 4, 2027 &bull; Nalbari, Assam
                 </p>
                 <p class="text-[10px] sm:text-[11px] text-[#8c2f3d] mt-0.5 tracking-wider">
-                  Gopal Bazar, Nalbari (Assam)
+                  Gopal Bazar, Nalbari
                 </p>
                 <div class="mt-2 inline-flex items-center gap-2 text-[9px] text-[#9a867a] tracking-[0.24em] uppercase">
                   <span class="w-5 h-px bg-[#d6b69b]"></span>
@@ -131,78 +203,101 @@
           </div>
         </div>
 
-        <!-- Front Pocket Folds (Realistic Curved-Bevel SVG Paper Geometry) -->
+        <!-- Front Pocket Folds (Realistic Curved-Bevel SVG Paper Geometry + OG Design) -->
         <div class="envelope-pocket">
           <svg class="w-full h-full block" viewBox="0 0 400 266" preserveAspectRatio="none" aria-hidden="true">
             <defs>
               <linearGradient id="paper-left" x1="0" y1="0" x2="1" y2="0.6">
-                <stop offset="0%" stop-color="#fcf9f4" />
-                <stop offset="100%" stop-color="#f0e7dc" />
+                <stop offset="0%" stop-color="#fcfaf5" />
+                <stop offset="100%" stop-color="#f2ebe1" />
               </linearGradient>
               <linearGradient id="paper-right" x1="1" y1="0" x2="0" y2="0.6">
-                <stop offset="0%" stop-color="#f4ece2" />
-                <stop offset="100%" stop-color="#e7dcd0" />
+                <stop offset="0%" stop-color="#f6efe5" />
+                <stop offset="100%" stop-color="#ebe2d6" />
               </linearGradient>
               <linearGradient id="paper-bottom" x1="0.2" y1="0" x2="0.8" y2="1">
-                <stop offset="0%" stop-color="#fdfbf7" />
-                <stop offset="55%" stop-color="#f5ede3" />
-                <stop offset="100%" stop-color="#eadfd3" />
+                <stop offset="0%" stop-color="#fdfbf6" />
+                <stop offset="55%" stop-color="#f8f2e8" />
+                <stop offset="100%" stop-color="#efe6d9" />
               </linearGradient>
               <filter id="fold-shadow-left" x="-10%" y="-10%" width="130%" height="130%">
-                <feDropShadow dx="2" dy="1" stdDeviation="2.5" flood-color="#5d483e" flood-opacity="0.14" />
+                <feDropShadow dx="2" dy="1" stdDeviation="2.5" flood-color="#5d483e" flood-opacity="0.11" />
               </filter>
               <filter id="fold-shadow-right" x="-20%" y="-10%" width="130%" height="130%">
-                <feDropShadow dx="-2" dy="1" stdDeviation="2.5" flood-color="#5d483e" flood-opacity="0.16" />
+                <feDropShadow dx="-2" dy="1" stdDeviation="2.5" flood-color="#5d483e" flood-opacity="0.12" />
               </filter>
               <filter id="fold-shadow-bottom" x="-10%" y="-20%" width="120%" height="130%">
-                <feDropShadow dx="0" dy="-3" stdDeviation="3.5" flood-color="#5a443a" flood-opacity="0.15" />
+                <feDropShadow dx="0" dy="-3" stdDeviation="3.5" flood-color="#5a443a" flood-opacity="0.12" />
               </filter>
             </defs>
 
             <!-- Left Wing -->
-            <path d="M 0,4 L 204,136 L 0,262 Z" fill="url(#paper-left)" filter="url(#fold-shadow-left)" />
-            <path d="M 0,4 L 204,136" stroke="rgba(255,255,255,0.8)" stroke-width="1" fill="none" />
+            <path d="M 0,4 L 78,128 L 0,262 Z" fill="url(#paper-left)" filter="url(#fold-shadow-left)" />
+            <path d="M 0,4 L 78,128" stroke="rgba(255,255,255,0.85)" stroke-width="1" fill="none" />
 
             <!-- Right Wing -->
-            <path d="M 400,4 L 196,136 L 400,262 Z" fill="url(#paper-right)" filter="url(#fold-shadow-right)" />
-            <path d="M 400,4 L 196,136" stroke="rgba(255,255,255,0.55)" stroke-width="1" fill="none" />
+            <path d="M 400,4 L 322,128 L 400,262 Z" fill="url(#paper-right)" filter="url(#fold-shadow-right)" />
+            <path d="M 400,4 L 322,128" stroke="rgba(255,255,255,0.6)" stroke-width="1" fill="none" />
 
-            <!-- Bottom Pocket Flap (Soft Rounded Apex) -->
-            <path d="M 0,266 L 176,126 Q 200,108 224,126 L 400,266 Z" fill="url(#paper-bottom)"
+            <!-- Wide Bottom Pocket Flap (Smooth unbroken ivory surface for invitation text) -->
+            <path d="M 0,266 L 46,122 Q 200,82 354,122 L 400,266 Z" fill="url(#paper-bottom)"
               filter="url(#fold-shadow-bottom)" />
             <!-- Crisp Paper Edge Highlight along Top Bevel of Bottom Pocket -->
-            <path d="M 2,265 L 176,126 Q 200,108 224,126 L 398,265" stroke="rgba(255,255,255,0.88)" stroke-width="1.2"
+            <path d="M 2,265 L 46,122 Q 200,82 354,122 L 398,265" stroke="rgba(255,255,255,0.9)" stroke-width="1.2"
               fill="none" />
           </svg>
+
+          <!-- Bottom-Left & Bottom-Right Rose-Gold Filigree Corners -->
+          <svg class="envelope-corner envelope-corner--bl" viewBox="0 0 64 64" aria-hidden="true">
+            <use href="#og-corner-filigree" transform="translate(0, 64) scale(1, -1)" />
+          </svg>
+          <svg class="envelope-corner envelope-corner--br" viewBox="0 0 64 64" aria-hidden="true">
+            <use href="#og-corner-filigree" transform="translate(64, 64) scale(-1, -1)" />
+          </svg>
+
+          <!-- Envelope Front Typography (matching assets/og-preview.jpg) -->
+          <div class="envelope-front-text">
+            <p class="envelope-front-kicker">Wedding Invitation</p>
+            <h2 class="envelope-front-names font-script">Jyotishman <span class="px-1">&amp;</span> Nitumoni</h2>
+            <p class="envelope-front-date">Thursday, March 4, 2027 &bull; Nalbari, Assam</p>
+          </div>
+
           <div class="envelope-paper-grain"></div>
         </div>
 
         <!-- 3D Top Euro-Flap (Outer Cotton Paper + Inner Gold-Lined Pattern) -->
         <div class="envelope-flap">
           <div class="flap-front">
-            <svg class="w-full h-full block overflow-visible" viewBox="0 0 400 172" preserveAspectRatio="none"
+            <svg class="w-full h-full block overflow-visible" viewBox="0 0 400 130" preserveAspectRatio="none"
               aria-hidden="true">
               <defs>
                 <linearGradient id="flap-paper-grad" x1="0.2" y1="0" x2="0.8" y2="1">
                   <stop offset="0%" stop-color="#fdfbf7" />
-                  <stop offset="65%" stop-color="#f7efe6" />
-                  <stop offset="100%" stop-color="#ede2d6" />
+                  <stop offset="65%" stop-color="#f8f2e8" />
+                  <stop offset="100%" stop-color="#efe6d9" />
                 </linearGradient>
                 <filter id="top-flap-cast" x="-10%" y="-10%" width="120%" height="135%">
-                  <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#4e382e" flood-opacity="0.2" />
+                  <feDropShadow dx="0" dy="5" stdDeviation="4.5" flood-color="#4e382e" flood-opacity="0.16" />
                 </filter>
               </defs>
-              <!-- Rounded Euro-Flap Silhouette -->
-              <path d="M 0,0 L 400,0 L 222,146 Q 200,165 178,146 Z" fill="url(#flap-paper-grad)"
-                filter="url(#top-flap-cast)" />
+              <!-- Rounded Euro-Flap Silhouette with Flat Upper Shoulders (keeps top filigree clear) -->
+              <path d="M 0,0 L 400,0 L 400,32 Q 352,58 224,108 Q 200,120 176,108 Q 48,58 0,32 Z"
+                fill="url(#flap-paper-grad)" filter="url(#top-flap-cast)" />
               <!-- Subtle Top Crease & Edge Highlight -->
               <path d="M 1,1 L 399,1" stroke="rgba(255,255,255,0.9)" stroke-width="1.2" fill="none" />
-              <path d="M 2,2 L 178,146 Q 200,164 222,146 L 398,2" stroke="rgba(255,255,255,0.65)" stroke-width="1"
-                fill="none" />
+              <path d="M 1,32 Q 48,58 176,108 Q 200,120 224,108 Q 352,58 399,32" stroke="rgba(255,255,255,0.75)"
+                stroke-width="1.1" fill="none" />
+            </svg>
+            <!-- Top-Left & Top-Right Rose-Gold Filigree Corners -->
+            <svg class="envelope-corner envelope-corner--tl" viewBox="0 0 64 64" aria-hidden="true">
+              <use href="#og-corner-filigree" />
+            </svg>
+            <svg class="envelope-corner envelope-corner--tr" viewBox="0 0 64 64" aria-hidden="true">
+              <use href="#og-corner-filigree" transform="translate(64, 0) scale(-1, 1)" />
             </svg>
           </div>
           <div class="flap-back">
-            <svg class="w-full h-full block" viewBox="0 0 400 172" preserveAspectRatio="none" aria-hidden="true">
+            <svg class="w-full h-full block" viewBox="0 0 400 130" preserveAspectRatio="none" aria-hidden="true">
               <defs>
                 <linearGradient id="flap-lining-grad" x1="0" y1="0" x2="1" y2="1">
                   <stop offset="0%" stop-color="#ead4c2" />
@@ -215,29 +310,30 @@
                   <circle cx="8" cy="8" r="1.2" fill="rgba(164, 114, 78, 0.25)" />
                 </pattern>
               </defs>
-              <path d="M 0,0 L 400,0 L 222,146 Q 200,165 178,146 Z" fill="url(#flap-lining-grad)" />
-              <path d="M 10,4 L 390,4 L 219,141 Q 200,157 181,141 Z" fill="url(#lining-lattice)"
-                stroke="rgba(182, 134, 96, 0.35)" stroke-width="1" />
+              <path d="M 0,0 L 400,0 L 400,32 Q 352,58 224,108 Q 200,120 176,108 Q 48,58 0,32 Z"
+                fill="url(#flap-lining-grad)" />
+              <path d="M 10,4 L 390,4 L 390,28 Q 344,53 220,103 Q 200,114 180,103 Q 56,53 10,28 Z"
+                fill="url(#lining-lattice)" stroke="rgba(182, 134, 96, 0.35)" stroke-width="1" />
             </svg>
           </div>
         </div>
 
-        <!-- Hand-Poured Photorealistic Crimson Wax Seal SVG -->
+        <!-- Hand-Poured Crimson Wax Seal with Flanking Gold Botanical Sprigs -->
         <div class="wax-seal" aria-hidden="true">
-          <svg class="wax-seal-svg w-[74px] h-[74px] sm:w-[82px] sm:h-[82px]" viewBox="0 0 120 120">
+          <svg class="wax-seal-svg w-[124px] h-[64px] sm:w-[146px] sm:h-[74px]" viewBox="0 0 220 120">
             <defs>
-              <!-- Outer Melted Wax Surface -->
+              <!-- Outer Melted Wax Surface (Deep Burgundy/Oxblood matching og-preview.jpg) -->
               <radialGradient id="wax-base" cx="35%" cy="30%" r="72%">
-                <stop offset="0%" stop-color="#c93b4b" />
-                <stop offset="38%" stop-color="#9e1e2e" />
-                <stop offset="76%" stop-color="#75111e" />
-                <stop offset="100%" stop-color="#4d0811" />
+                <stop offset="0%" stop-color="#9e242c" />
+                <stop offset="40%" stop-color="#7c161e" />
+                <stop offset="78%" stop-color="#5c0d14" />
+                <stop offset="100%" stop-color="#3c060a" />
               </radialGradient>
               <!-- Inner Debossed Stamp Pool -->
               <radialGradient id="wax-inner-well" cx="55%" cy="60%" r="65%">
-                <stop offset="0%" stop-color="#a82434" />
-                <stop offset="75%" stop-color="#7d1422" />
-                <stop offset="100%" stop-color="#5c0c17" />
+                <stop offset="0%" stop-color="#871c24" />
+                <stop offset="75%" stop-color="#661017" />
+                <stop offset="100%" stop-color="#4b090f" />
               </radialGradient>
               <!-- Metallic Gold Rim Sheen -->
               <linearGradient id="wax-gold-foil" x1="0" y1="0" x2="1" y2="1">
@@ -247,40 +343,72 @@
               </linearGradient>
               <!-- Physical Shadow onto Envelope Paper -->
               <filter id="wax-cast-shadow" x="-25%" y="-25%" width="150%" height="150%">
-                <feDropShadow dx="2" dy="6" stdDeviation="4.5" flood-color="#3b1818" flood-opacity="0.48" />
+                <feDropShadow dx="1.5" dy="5" stdDeviation="4" flood-color="#3b1818" flood-opacity="0.44" />
               </filter>
               <!-- Specular Wax Gloss -->
               <linearGradient id="wax-gloss" x1="0" y1="0" x2="0.8" y2="1">
-                <stop offset="0%" stop-color="rgba(255,235,230,0.42)" />
-                <stop offset="100%" stop-color="rgba(255,235,230,0)" />
+                <stop offset="0%" stop-color="rgba(255,230,225,0.34)" />
+                <stop offset="100%" stop-color="rgba(255,230,225,0)" />
               </linearGradient>
+
+              <!-- Reusable Gold Botanical Leaf Sprig -->
+              <g id="wax-gold-sprig">
+                <!-- Main arching stem -->
+                <path d="M 48,74 C 34,66 22,52 14,28" fill="none" stroke="#b69358" stroke-width="1.4"
+                  stroke-linecap="round" />
+                <!-- Secondary stem -->
+                <path d="M 38,68 C 28,68 18,64 10,56" fill="none" stroke="#b69358" stroke-width="1.15"
+                  stroke-linecap="round" />
+                <!-- Leaves along main stem -->
+                <path d="M 14,28 C 10,20 12,12 18,10 C 20,16 18,24 14,28 Z" fill="none" stroke="#b69358"
+                  stroke-width="1.2" />
+                <path d="M 18,38 C 11,34 6,28 8,22 C 14,24 18,30 18,38 Z" fill="none" stroke="#b69358"
+                  stroke-width="1.15" />
+                <path d="M 20,42 C 26,34 30,28 28,20 C 22,24 19,32 20,42 Z" fill="none" stroke="#b69358"
+                  stroke-width="1.15" />
+                <path d="M 27,54 C 18,52 12,48 11,42 C 18,43 24,48 27,54 Z" fill="none" stroke="#b69358"
+                  stroke-width="1.1" />
+                <path d="M 28,55 C 33,47 37,40 35,33 C 29,38 27,46 28,55 Z" fill="none" stroke="#b69358"
+                  stroke-width="1.1" />
+                <!-- Lower leaves & tiny berries -->
+                <path d="M 10,56 C 4,56 1,60 4,65 C 9,64 12,60 10,56 Z" fill="none" stroke="#b69358"
+                  stroke-width="1.05" />
+                <path d="M 23,66 C 17,69 15,74 20,77 C 24,74 26,69 23,66 Z" fill="none" stroke="#b69358"
+                  stroke-width="1.05" />
+                <circle cx="10" cy="40" r="1.5" fill="#b69358" />
+                <circle cx="32" cy="24" r="1.4" fill="#b69358" />
+              </g>
             </defs>
 
-            <g filter="url(#wax-cast-shadow)">
+            <!-- Left & Right Gold Botanical Sprigs -->
+            <use href="#wax-gold-sprig" transform="translate(8, 2)" />
+            <use href="#wax-gold-sprig" transform="translate(212, 2) scale(-1, 1)" />
+
+            <!-- Central Hand-Poured Wax Seal -->
+            <g transform="translate(50, 0)" filter="url(#wax-cast-shadow)">
               <!-- Irregular Hand-Poured Wax Blob Silhouette -->
               <path
-                d="M60,8 C72,7 84,11 93,19 C104,26 111,38 112,51 C114,64 110,77 101,88 C95,100 82,109 68,111 C55,114 41,111 30,103 C18,96 10,84 8,70 C5,57 9,43 16,32 C22,19 35,11 49,9 Z"
+                d="M60,10 C72,9 84,13 93,21 C103,28 110,39 111,51 C113,64 109,77 100,87 C94,99 81,108 68,110 C55,113 41,110 30,102 C19,95 11,83 9,70 C6,57 10,43 17,33 C23,20 35,12 49,10 Z"
                 fill="url(#wax-base)" />
 
               <!-- Raised Outer Wax Ridge -->
               <path
-                d="M60,13 C71,12 81,16 89,23 C99,30 105,40 106,52 C108,63 104,74 96,84 C91,95 79,103 67,105 C56,108 43,105 33,98 C22,91 15,81 13,68 C11,57 14,45 21,35 C26,23 37,16 49,14 Z"
-                fill="none" stroke="rgba(255, 200, 195, 0.16)" stroke-width="1.8" />
+                d="M60,15 C71,14 81,18 89,25 C98,31 104,41 105,52 C107,63 103,74 95,84 C90,94 79,102 67,104 C56,107 43,104 33,97 C23,90 16,80 14,68 C12,57 15,45 22,35 C27,24 37,17 49,15 Z"
+                fill="none" stroke="rgba(255, 200, 195, 0.14)" stroke-width="1.8" />
 
               <!-- Stamped Recessed Well -->
-              <circle cx="60" cy="60" r="34" fill="url(#wax-inner-well)" />
-              <circle cx="60" cy="60" r="34" fill="none" stroke="rgba(42, 4, 10, 0.55)" stroke-width="2" />
-              <circle cx="60" cy="60" r="32.2" fill="none" stroke="url(#wax-gold-foil)" stroke-opacity="0.55"
-                stroke-width="1" />
+              <circle cx="60" cy="60" r="33" fill="url(#wax-inner-well)" />
+              <circle cx="60" cy="60" r="33" fill="none" stroke="rgba(36, 4, 8, 0.6)" stroke-width="2" />
+              <circle cx="60" cy="60" r="30.5" fill="none" stroke="rgba(182, 134, 96, 0.35)" stroke-width="0.9" />
 
               <!-- Subtle Wax Sheen Top-Left -->
-              <ellipse cx="44" cy="36" rx="20" ry="10" transform="rotate(-24 44 36)" fill="url(#wax-gloss)" />
+              <ellipse cx="44" cy="36" rx="19" ry="9" transform="rotate(-24 44 36)" fill="url(#wax-gloss)" />
 
-              <!-- Embossed / Stamped Monogram with Recessed Shadow -->
+              <!-- Subtle Debossed Monogram -->
               <text x="60.8" y="66.8" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif"
-                font-size="25" font-weight="700" letter-spacing="-0.5" fill="rgba(40, 4, 10, 0.65)">J&amp;N</text>
-              <text x="60" y="66" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="25"
-                font-weight="700" letter-spacing="-0.5" fill="url(#wax-gold-foil)">J&amp;N</text>
+                font-size="22" font-weight="700" letter-spacing="-0.5" fill="rgba(36, 4, 8, 0.55)">J&amp;N</text>
+              <text x="60" y="66" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="22"
+                font-weight="700" letter-spacing="-0.5" fill="rgba(235, 204, 162, 0.72)">J&amp;N</text>
             </g>
           </svg>
         </div>
