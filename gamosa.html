@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,8 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
   <style>
     :root {
       --cotton-base: #faf7f1;
@@ -46,8 +46,7 @@
       container-type: inline-size;
       display: flex;
       flex-direction: column;
-      filter: drop-shadow(0 18px 34px rgba(45, 32, 24, 0.18))
-              drop-shadow(0 4px 10px rgba(45, 32, 24, 0.1));
+      filter: drop-shadow(0 18px 34px rgba(45, 32, 24, 0.18)) drop-shadow(0 4px 10px rgba(45, 32, 24, 0.1));
     }
 
     /* Top & Bottom Handloom Cotton Fringe */
@@ -56,8 +55,7 @@
       width: 100%;
       flex-shrink: 0;
       background-image:
-        repeating-linear-gradient(
-          90deg,
+        repeating-linear-gradient(90deg,
           rgba(246, 242, 234, 0.95) 0px,
           rgba(246, 242, 234, 0.95) 2px,
           transparent 2px,
@@ -65,18 +63,17 @@
           rgba(232, 224, 210, 0.9) 3.5px,
           rgba(232, 224, 210, 0.9) 5px,
           transparent 5px,
-          transparent 7px
-        );
+          transparent 7px);
     }
 
     .fringe--top {
-      mask-image: linear-gradient(to top, rgba(0,0,0,1) 25%, rgba(0,0,0,0.2) 100%);
-      -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,1) 25%, rgba(0,0,0,0.2) 100%);
+      mask-image: linear-gradient(to top, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 0.2) 100%);
+      -webkit-mask-image: linear-gradient(to top, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 0.2) 100%);
     }
 
     .fringe--bottom {
-      mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 25%, rgba(0,0,0,0.2) 100%);
-      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 25%, rgba(0,0,0,0.2) 100%);
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 0.2) 100%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 0.2) 100%);
     }
 
     /* Main Woven Fabric Sheet */
@@ -99,38 +96,30 @@
       z-index: 20;
       background-image:
         /* Fine cotton weft (horizontal) */
-        repeating-linear-gradient(
-          0deg,
+        repeating-linear-gradient(0deg,
           rgba(165, 148, 126, 0.055) 0px,
           rgba(165, 148, 126, 0.055) 1px,
           rgba(255, 255, 255, 0.14) 1px,
-          rgba(255, 255, 255, 0.14) 2px
-        ),
+          rgba(255, 255, 255, 0.14) 2px),
         /* Fine cotton warp (vertical) */
-        repeating-linear-gradient(
-          90deg,
+        repeating-linear-gradient(90deg,
           rgba(165, 148, 126, 0.055) 0px,
           rgba(165, 148, 126, 0.055) 1px,
           rgba(255, 255, 255, 0.1) 1px,
-          rgba(255, 255, 255, 0.1) 2px
-        ),
+          rgba(255, 255, 255, 0.1) 2px),
         /* Gentle natural cloth fold highlights */
-        linear-gradient(
-          180deg,
+        linear-gradient(180deg,
           rgba(255, 255, 255, 0.16) 0%,
           rgba(210, 198, 180, 0.06) 24%,
           rgba(255, 255, 255, 0.14) 50%,
           rgba(210, 198, 180, 0.07) 76%,
-          rgba(255, 255, 255, 0.12) 100%
-        ),
-        linear-gradient(
-          90deg,
+          rgba(255, 255, 255, 0.12) 100%),
+        linear-gradient(90deg,
           rgba(0, 0, 0, 0.03) 0%,
           transparent 4%,
           rgba(255, 255, 255, 0.1) 50%,
           transparent 96%,
-          rgba(0, 0, 0, 0.03) 100%
-        );
+          rgba(0, 0, 0, 0.03) 100%);
     }
 
     /* =========================================================
@@ -159,42 +148,40 @@
     .side-border__stripes {
       position: absolute;
       inset: 0;
-      background: linear-gradient(
-        to right,
-        transparent 0%,
-        transparent 3%,
-        /* Outer medium red stripe */
-        var(--red-stripe) 3%,
-        var(--red-stripe) 11%,
-        transparent 11%,
-        transparent 15%,
-        /* First group of 5 fine red pinstripes */
-        var(--red-stripe) 15%, var(--red-stripe) 17.5%,
-        transparent 17.5%, transparent 20%,
-        var(--red-stripe) 20%, var(--red-stripe) 22.5%,
-        transparent 22.5%, transparent 25%,
-        var(--red-stripe) 25%, var(--red-stripe) 27.5%,
-        transparent 27.5%, transparent 30%,
-        var(--red-stripe) 30%, var(--red-stripe) 32.5%,
-        transparent 32.5%, transparent 35%,
-        var(--red-stripe) 35%, var(--red-stripe) 37.5%,
-        transparent 37.5%, transparent 42%,
-        /* Second group of 5 fine red pinstripes */
-        var(--red-stripe) 42%, var(--red-stripe) 44.5%,
-        transparent 44.5%, transparent 47%,
-        var(--red-stripe) 47%, var(--red-stripe) 49.5%,
-        transparent 49.5%, transparent 52%,
-        var(--red-stripe) 52%, var(--red-stripe) 54.5%,
-        transparent 54.5%, transparent 57%,
-        var(--red-stripe) 57%, var(--red-stripe) 59.5%,
-        transparent 59.5%, transparent 62%,
-        var(--red-stripe) 62%, var(--red-stripe) 64.5%,
-        transparent 64.5%, transparent 70%,
-        /* Thick inner solid red stripe facing the white center */
-        var(--red-stripe) 70%,
-        var(--red-stripe) 98%,
-        transparent 98%
-      );
+      background: linear-gradient(to right,
+          transparent 0%,
+          transparent 3%,
+          /* Outer medium red stripe */
+          var(--red-stripe) 3%,
+          var(--red-stripe) 11%,
+          transparent 11%,
+          transparent 15%,
+          /* First group of 5 fine red pinstripes */
+          var(--red-stripe) 15%, var(--red-stripe) 17.5%,
+          transparent 17.5%, transparent 20%,
+          var(--red-stripe) 20%, var(--red-stripe) 22.5%,
+          transparent 22.5%, transparent 25%,
+          var(--red-stripe) 25%, var(--red-stripe) 27.5%,
+          transparent 27.5%, transparent 30%,
+          var(--red-stripe) 30%, var(--red-stripe) 32.5%,
+          transparent 32.5%, transparent 35%,
+          var(--red-stripe) 35%, var(--red-stripe) 37.5%,
+          transparent 37.5%, transparent 42%,
+          /* Second group of 5 fine red pinstripes */
+          var(--red-stripe) 42%, var(--red-stripe) 44.5%,
+          transparent 44.5%, transparent 47%,
+          var(--red-stripe) 47%, var(--red-stripe) 49.5%,
+          transparent 49.5%, transparent 52%,
+          var(--red-stripe) 52%, var(--red-stripe) 54.5%,
+          transparent 54.5%, transparent 57%,
+          var(--red-stripe) 57%, var(--red-stripe) 59.5%,
+          transparent 59.5%, transparent 62%,
+          var(--red-stripe) 62%, var(--red-stripe) 64.5%,
+          transparent 64.5%, transparent 70%,
+          /* Thick inner solid red stripe facing the white center */
+          var(--red-stripe) 70%,
+          var(--red-stripe) 98%,
+          transparent 98%);
       opacity: 0.88;
     }
 
@@ -203,13 +190,11 @@
       content: "";
       position: absolute;
       inset: 0;
-      background-image: repeating-linear-gradient(
-        0deg,
-        rgba(250, 247, 241, 0.42) 0px,
-        rgba(250, 247, 241, 0.42) 1px,
-        transparent 1px,
-        transparent 2.5px
-      );
+      background-image: repeating-linear-gradient(0deg,
+          rgba(250, 247, 241, 0.42) 0px,
+          rgba(250, 247, 241, 0.42) 1px,
+          transparent 1px,
+          transparent 2.5px);
     }
 
     /* =========================================================
@@ -223,23 +208,21 @@
       aspect-ratio: 1 / 0.1935;
       flex-shrink: 0;
       z-index: 6;
-      background-image: linear-gradient(
-        to bottom,
-        transparent 0%,
-        transparent 16%,
-        rgba(211, 25, 34, 0.35) 16%, rgba(211, 25, 34, 0.35) 18.5%,
-        transparent 18.5%, transparent 22%,
-        rgba(211, 25, 34, 0.25) 22%, rgba(211, 25, 34, 0.25) 24%,
-        transparent 24%, transparent 44%,
-        rgba(211, 25, 34, 0.32) 44%, rgba(211, 25, 34, 0.32) 46.5%,
-        transparent 46.5%, transparent 50%,
-        rgba(211, 25, 34, 0.24) 50%, rgba(211, 25, 34, 0.24) 52%,
-        transparent 52%, transparent 73%,
-        rgba(211, 25, 34, 0.36) 73%, rgba(211, 25, 34, 0.36) 75.5%,
-        transparent 75.5%, transparent 79%,
-        rgba(211, 25, 34, 0.28) 79%, rgba(211, 25, 34, 0.28) 81%,
-        transparent 81%, transparent 100%
-      );
+      background-image: linear-gradient(to bottom,
+          transparent 0%,
+          transparent 16%,
+          rgba(211, 25, 34, 0.35) 16%, rgba(211, 25, 34, 0.35) 18.5%,
+          transparent 18.5%, transparent 22%,
+          rgba(211, 25, 34, 0.25) 22%, rgba(211, 25, 34, 0.25) 24%,
+          transparent 24%, transparent 44%,
+          rgba(211, 25, 34, 0.32) 44%, rgba(211, 25, 34, 0.32) 46.5%,
+          transparent 46.5%, transparent 50%,
+          rgba(211, 25, 34, 0.24) 50%, rgba(211, 25, 34, 0.24) 52%,
+          transparent 52%, transparent 73%,
+          rgba(211, 25, 34, 0.36) 73%, rgba(211, 25, 34, 0.36) 75.5%,
+          transparent 75.5%, transparent 79%,
+          rgba(211, 25, 34, 0.28) 79%, rgba(211, 25, 34, 0.28) 81%,
+          transparent 81%, transparent 100%);
     }
 
     .end-band--bottom {
@@ -262,35 +245,33 @@
       width: 11.2%;
       flex-shrink: 0;
       position: relative;
-      background: linear-gradient(
-        to right,
-        transparent 0%,
-        transparent 3%,
-        var(--red-deep) 3%, var(--red-deep) 11%,
-        rgba(250, 247, 241, 0.7) 11%, rgba(250, 247, 241, 0.7) 15%,
-        var(--red-deep) 15%, var(--red-deep) 17.5%,
-        rgba(250, 247, 241, 0.7) 17.5%, rgba(250, 247, 241, 0.7) 20%,
-        var(--red-deep) 20%, var(--red-deep) 22.5%,
-        rgba(250, 247, 241, 0.7) 22.5%, rgba(250, 247, 241, 0.7) 25%,
-        var(--red-deep) 25%, var(--red-deep) 27.5%,
-        rgba(250, 247, 241, 0.7) 27.5%, rgba(250, 247, 241, 0.7) 30%,
-        var(--red-deep) 30%, var(--red-deep) 32.5%,
-        rgba(250, 247, 241, 0.7) 32.5%, rgba(250, 247, 241, 0.7) 35%,
-        var(--red-deep) 35%, var(--red-deep) 37.5%,
-        rgba(250, 247, 241, 0.7) 37.5%, rgba(250, 247, 241, 0.7) 42%,
-        var(--red-deep) 42%, var(--red-deep) 44.5%,
-        rgba(250, 247, 241, 0.7) 44.5%, rgba(250, 247, 241, 0.7) 47%,
-        var(--red-deep) 47%, var(--red-deep) 49.5%,
-        rgba(250, 247, 241, 0.7) 49.5%, rgba(250, 247, 241, 0.7) 52%,
-        var(--red-deep) 52%, var(--red-deep) 54.5%,
-        rgba(250, 247, 241, 0.7) 54.5%, rgba(250, 247, 241, 0.7) 57%,
-        var(--red-deep) 57%, var(--red-deep) 59.5%,
-        rgba(250, 247, 241, 0.7) 59.5%, rgba(250, 247, 241, 0.7) 62%,
-        var(--red-deep) 62%, var(--red-deep) 64.5%,
-        rgba(250, 247, 241, 0.7) 64.5%, rgba(250, 247, 241, 0.7) 70%,
-        var(--red-deep) 70%, var(--red-deep) 98%,
-        transparent 98%
-      );
+      background: linear-gradient(to right,
+          transparent 0%,
+          transparent 3%,
+          var(--red-deep) 3%, var(--red-deep) 11%,
+          rgba(250, 247, 241, 0.7) 11%, rgba(250, 247, 241, 0.7) 15%,
+          var(--red-deep) 15%, var(--red-deep) 17.5%,
+          rgba(250, 247, 241, 0.7) 17.5%, rgba(250, 247, 241, 0.7) 20%,
+          var(--red-deep) 20%, var(--red-deep) 22.5%,
+          rgba(250, 247, 241, 0.7) 22.5%, rgba(250, 247, 241, 0.7) 25%,
+          var(--red-deep) 25%, var(--red-deep) 27.5%,
+          rgba(250, 247, 241, 0.7) 27.5%, rgba(250, 247, 241, 0.7) 30%,
+          var(--red-deep) 30%, var(--red-deep) 32.5%,
+          rgba(250, 247, 241, 0.7) 32.5%, rgba(250, 247, 241, 0.7) 35%,
+          var(--red-deep) 35%, var(--red-deep) 37.5%,
+          rgba(250, 247, 241, 0.7) 37.5%, rgba(250, 247, 241, 0.7) 42%,
+          var(--red-deep) 42%, var(--red-deep) 44.5%,
+          rgba(250, 247, 241, 0.7) 44.5%, rgba(250, 247, 241, 0.7) 47%,
+          var(--red-deep) 47%, var(--red-deep) 49.5%,
+          rgba(250, 247, 241, 0.7) 49.5%, rgba(250, 247, 241, 0.7) 52%,
+          var(--red-deep) 52%, var(--red-deep) 54.5%,
+          rgba(250, 247, 241, 0.7) 54.5%, rgba(250, 247, 241, 0.7) 57%,
+          var(--red-deep) 57%, var(--red-deep) 59.5%,
+          rgba(250, 247, 241, 0.7) 59.5%, rgba(250, 247, 241, 0.7) 62%,
+          var(--red-deep) 62%, var(--red-deep) 64.5%,
+          rgba(250, 247, 241, 0.7) 64.5%, rgba(250, 247, 241, 0.7) 70%,
+          var(--red-deep) 70%, var(--red-deep) 98%,
+          transparent 98%);
     }
 
     /* Subtle stitched selvedge rib along the corner intersection */
@@ -299,20 +280,16 @@
       position: absolute;
       inset: 0;
       background-image:
-        repeating-linear-gradient(
-          0deg,
+        repeating-linear-gradient(0deg,
           rgba(255, 255, 255, 0.18) 0px,
           rgba(255, 255, 255, 0.18) 1.5px,
           transparent 1.5px,
-          transparent 4px
-        ),
-        linear-gradient(
-          to right,
+          transparent 4px),
+        linear-gradient(to right,
           transparent 0%,
           transparent 42%,
           rgba(120, 8, 12, 0.35) 43%,
-          transparent 45%
-        );
+          transparent 45%);
     }
 
     .phool-corner--right {
@@ -538,10 +515,12 @@
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
       }
+
       body {
         background: none;
         padding: 0;
       }
+
       .gamosa-wrapper {
         width: 100%;
         max-width: 440px;
@@ -552,6 +531,7 @@
     }
   </style>
 </head>
+
 <body>
   <main class="gamosa-wrapper" aria-label="Assamese Gamosa in Portrait Orientation">
     <div class="fringe fringe--top" aria-hidden="true"></div>
@@ -575,25 +555,31 @@
           <svg viewBox="0 0 800 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
             <defs>
               <!-- Diagonal woven twill hatching for the negative space -->
-              <pattern id="twill-hatch" width="6.5" height="6.5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+              <pattern id="twill-hatch" width="6.5" height="6.5" patternUnits="userSpaceOnUse"
+                patternTransform="rotate(40)">
                 <line x1="0" y1="0" x2="0" y2="6.5" stroke="#d9141d" stroke-width="1.45" stroke-opacity="0.58" />
               </pattern>
 
               <!-- Fine cross-hatch lattice for the oval medallions -->
-              <pattern id="oval-lattice" width="8.5" height="8.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <pattern id="oval-lattice" width="8.5" height="8.5" patternUnits="userSpaceOnUse"
+                patternTransform="rotate(45)">
                 <line x1="0" y1="0" x2="0" y2="8.5" stroke="#d9141d" stroke-width="2.1" />
                 <line x1="0" y1="0" x2="8.5" y2="0" stroke="#d9141d" stroke-width="2.1" />
               </pattern>
 
               <!-- Reusable 7-lobed scalloped leaf cluster (palmette) -->
               <g id="scallop-leaf">
-                <path d="M-21.5,0 C-21.5,-10 -15,-17 -11,-15 C-14,-20 -9,-27 -4,-23 C-5,-29 5,-29 4,-23 C9,-27 14,-20 11,-15 C15,-17 21.5,-10 21.5,0 Z" fill="#d9141d" />
-                <path d="M0,-2 L0,-22 M0,-6 L-9,-18 M0,-6 L9,-18 M0,-4 L-15,-10 M0,-4 L15,-10" stroke="#faf7f1" stroke-width="1.4" stroke-linecap="round" fill="none" />
+                <path
+                  d="M-21.5,0 C-21.5,-10 -15,-17 -11,-15 C-14,-20 -9,-27 -4,-23 C-5,-29 5,-29 4,-23 C9,-27 14,-20 11,-15 C15,-17 21.5,-10 21.5,0 Z"
+                  fill="#d9141d" />
+                <path d="M0,-2 L0,-22 M0,-6 L-9,-18 M0,-6 L9,-18 M0,-4 L-15,-10 M0,-4 L15,-10" stroke="#faf7f1"
+                  stroke-width="1.4" stroke-linecap="round" fill="none" />
               </g>
 
               <!-- Reusable 4-petal diamond floret -->
               <g id="diamond-floret">
-                <path d="M0,-14 L5,-5 L14,0 L5,5 L0,14 L-5,5 L-14,0 L-5,-5 Z" fill="#d9141d" stroke="#faf7f1" stroke-width="2.5" stroke-linejoin="round" />
+                <path d="M0,-14 L5,-5 L14,0 L5,5 L0,14 L-5,5 L-14,0 L-5,-5 Z" fill="#d9141d" stroke="#faf7f1"
+                  stroke-width="2.5" stroke-linejoin="round" />
                 <path d="M0,-13 L4.5,-4.5 L13,0 L4.5,4.5 L0,13 L-4.5,4.5 L-13,0 L-4.5,-4.5 Z" fill="#d9141d" />
                 <circle cx="0" cy="0" r="2.5" fill="#faf7f1" />
                 <circle cx="0" cy="-16" r="2.1" fill="#d9141d" />
@@ -605,7 +591,8 @@
               <!-- Reusable Assamese Jaapi Motif (fuller, wider curved brim) -->
               <g id="jaapi-motif">
                 <!-- White halo for crisp separation from hatched background -->
-                <path d="M-64,18 C-40,-18 -14,-38 0,-52 C14,-38 40,-18 64,18 C40,34 -40,34 -64,18 Z" fill="#faf7f1" stroke="#faf7f1" stroke-width="7" stroke-linejoin="round" />
+                <path d="M-64,18 C-40,-18 -14,-38 0,-52 C14,-38 40,-18 64,18 C40,34 -40,34 -64,18 Z" fill="#faf7f1"
+                  stroke="#faf7f1" stroke-width="7" stroke-linejoin="round" />
                 <!-- Outer red Jaapi silhouette -->
                 <path d="M-62,17 C-38,-16 -13,-36 0,-50 C13,-36 38,-16 62,17 C38,32 -38,32 -62,17 Z" fill="#d9141d" />
                 <!-- Top finial tip -->
@@ -615,7 +602,8 @@
                 <!-- Decorative red inner dome -->
                 <path d="M-44,12 C-25,-10 -9,-22 0,-31 C9,-22 25,-10 44,12 C24,21 -24,21 -44,12 Z" fill="#d9141d" />
                 <!-- White ribs inside the Jaapi dome -->
-                <path d="M0,-30 L0,18 M-6,-24 L-19,17 M6,-24 L19,17 M-14,-16 L-35,14 M14,-16 L35,14" stroke="#faf7f1" stroke-width="2.3" stroke-linecap="round" fill="none" />
+                <path d="M0,-30 L0,18 M-6,-24 L-19,17 M6,-24 L19,17 M-14,-16 L-35,14 M14,-16 L35,14" stroke="#faf7f1"
+                  stroke-width="2.3" stroke-linecap="round" fill="none" />
                 <!-- Curved lower rim band -->
                 <path d="M-48,14 Q0,26 48,14" stroke="#faf7f1" stroke-width="2.6" fill="none" />
                 <!-- Decorative dots along lower brim -->
@@ -633,7 +621,8 @@
                 <circle cx="0" cy="-44" r="8" fill="none" stroke="#d9141d" stroke-width="3.8" />
                 <ellipse cx="0" cy="4" rx="30" ry="41" fill="#d9141d" />
                 <ellipse cx="0" cy="4" rx="24.5" ry="34.5" fill="#faf7f1" />
-                <ellipse cx="0" cy="4" rx="21.5" ry="31" fill="url(#oval-lattice)" stroke="#d9141d" stroke-width="2.2" />
+                <ellipse cx="0" cy="4" rx="21.5" ry="31" fill="url(#oval-lattice)" stroke="#d9141d"
+                  stroke-width="2.2" />
                 <!-- Flanking curved leaf tendrils -->
                 <path d="M-31,32 C-43,20 -45,-2 -35,-20 C-32,-12 -34,8 -27,22 Z" fill="#d9141d" />
                 <path d="M31,32 C43,20 45,-2 35,-20 C32,-12 34,8 27,22 Z" fill="#d9141d" />
@@ -641,7 +630,9 @@
 
               <!-- Reusable Butterfly / Xophura Floral Motif -->
               <g id="butterfly-motif">
-                <path d="M0,-36 C-18,-54 -54,-46 -56,-16 C-58,6 -36,16 -26,18 C-42,24 -48,46 -30,52 C-14,56 -4,38 0,26 C4,38 14,56 30,52 C48,46 42,24 26,18 C36,16 58,6 56,-16 C54,-46 18,-54 0,-36 Z" fill="#faf7f1" stroke="#faf7f1" stroke-width="7" stroke-linejoin="round" />
+                <path
+                  d="M0,-36 C-18,-54 -54,-46 -56,-16 C-58,6 -36,16 -26,18 C-42,24 -48,46 -30,52 C-14,56 -4,38 0,26 C4,38 14,56 30,52 C48,46 42,24 26,18 C36,16 58,6 56,-16 C54,-46 18,-54 0,-36 Z"
+                  fill="#faf7f1" stroke="#faf7f1" stroke-width="7" stroke-linejoin="round" />
                 <!-- Upper Wings -->
                 <path d="M-4,-12 C-16,-48 -54,-44 -54,-15 C-54,6 -30,15 -6,10 Z" fill="#d9141d" />
                 <path d="M4,-12 C16,-48 54,-44 54,-15 C54,6 30,15 6,10 Z" fill="#d9141d" />
@@ -659,16 +650,22 @@
                 <circle cx="24" cy="31" r="3.2" fill="#d9141d" />
                 <!-- Central Body & Antennae -->
                 <ellipse cx="0" cy="5" rx="6" ry="25" fill="#d9141d" stroke="#faf7f1" stroke-width="2.2" />
-                <path d="M-3,-20 C-9,-36 -18,-40 -24,-36 M3,-20 C9,-36 18,-40 24,-36" stroke="#d9141d" stroke-width="2.8" stroke-linecap="round" fill="none" />
+                <path d="M-3,-20 C-9,-36 -18,-40 -24,-36 M3,-20 C9,-36 18,-40 24,-36" stroke="#d9141d"
+                  stroke-width="2.8" stroke-linecap="round" fill="none" />
                 <circle cx="-24" cy="-36" r="2.8" fill="#d9141d" />
                 <circle cx="24" cy="-36" r="2.8" fill="#d9141d" />
               </g>
 
               <!-- Reusable Lush Floral Palmette / Lotus Sprig -->
               <g id="lotus-sprig">
-                <path d="M0,24 C-10,10 -24,6 -28,-8 C-18,-9 -9,-2 -5,6 C-11,-12 -8,-28 0,-34 C8,-28 11,-12 5,6 C9,-2 18,-9 28,-8 C24,6 10,10 0,24 Z" fill="#d9141d" stroke="#faf7f1" stroke-width="4" stroke-linejoin="round" />
-                <path d="M0,24 C-10,10 -24,6 -28,-8 C-18,-9 -9,-2 -5,6 C-11,-12 -8,-28 0,-34 C8,-28 11,-12 5,6 C9,-2 18,-9 28,-8 C24,6 10,10 0,24 Z" fill="#d9141d" />
-                <path d="M0,20 L0,-25 M-3,4 L-16,-4 M3,4 L16,-4" stroke="#faf7f1" stroke-width="1.8" stroke-linecap="round" />
+                <path
+                  d="M0,24 C-10,10 -24,6 -28,-8 C-18,-9 -9,-2 -5,6 C-11,-12 -8,-28 0,-34 C8,-28 11,-12 5,6 C9,-2 18,-9 28,-8 C24,6 10,10 0,24 Z"
+                  fill="#d9141d" stroke="#faf7f1" stroke-width="4" stroke-linejoin="round" />
+                <path
+                  d="M0,24 C-10,10 -24,6 -28,-8 C-18,-9 -9,-2 -5,6 C-11,-12 -8,-28 0,-34 C8,-28 11,-12 5,6 C9,-2 18,-9 28,-8 C24,6 10,10 0,24 Z"
+                  fill="#d9141d" />
+                <path d="M0,20 L0,-25 M-3,4 L-16,-4 M3,4 L16,-4" stroke="#faf7f1" stroke-width="1.8"
+                  stroke-linecap="round" />
               </g>
             </defs>
 
@@ -838,20 +835,44 @@
             <line x1="0" y1="186" x2="800" y2="186" stroke="#d31922" stroke-width="1.5" />
             <line x1="0" y1="190" x2="800" y2="190" stroke="#d31922" stroke-width="2.5" />
             <g transform="translate(0, 29)">
-              <use href="#scallop-leaf" x="22" /><use href="#scallop-leaf" x="66.5" /><use href="#scallop-leaf" x="111" />
-              <use href="#scallop-leaf" x="155.5" /><use href="#scallop-leaf" x="200" /><use href="#scallop-leaf" x="244.5" />
-              <use href="#scallop-leaf" x="289" /><use href="#scallop-leaf" x="333.5" /><use href="#scallop-leaf" x="378" />
-              <use href="#scallop-leaf" x="422.5" /><use href="#scallop-leaf" x="467" /><use href="#scallop-leaf" x="511.5" />
-              <use href="#scallop-leaf" x="556" /><use href="#scallop-leaf" x="600.5" /><use href="#scallop-leaf" x="645" />
-              <use href="#scallop-leaf" x="689.5" /><use href="#scallop-leaf" x="734" /><use href="#scallop-leaf" x="778.5" />
+              <use href="#scallop-leaf" x="22" />
+              <use href="#scallop-leaf" x="66.5" />
+              <use href="#scallop-leaf" x="111" />
+              <use href="#scallop-leaf" x="155.5" />
+              <use href="#scallop-leaf" x="200" />
+              <use href="#scallop-leaf" x="244.5" />
+              <use href="#scallop-leaf" x="289" />
+              <use href="#scallop-leaf" x="333.5" />
+              <use href="#scallop-leaf" x="378" />
+              <use href="#scallop-leaf" x="422.5" />
+              <use href="#scallop-leaf" x="467" />
+              <use href="#scallop-leaf" x="511.5" />
+              <use href="#scallop-leaf" x="556" />
+              <use href="#scallop-leaf" x="600.5" />
+              <use href="#scallop-leaf" x="645" />
+              <use href="#scallop-leaf" x="689.5" />
+              <use href="#scallop-leaf" x="734" />
+              <use href="#scallop-leaf" x="778.5" />
             </g>
             <g transform="translate(0, 191) scale(1, -1)">
-              <use href="#scallop-leaf" x="22" /><use href="#scallop-leaf" x="66.5" /><use href="#scallop-leaf" x="111" />
-              <use href="#scallop-leaf" x="155.5" /><use href="#scallop-leaf" x="200" /><use href="#scallop-leaf" x="244.5" />
-              <use href="#scallop-leaf" x="289" /><use href="#scallop-leaf" x="333.5" /><use href="#scallop-leaf" x="378" />
-              <use href="#scallop-leaf" x="422.5" /><use href="#scallop-leaf" x="467" /><use href="#scallop-leaf" x="511.5" />
-              <use href="#scallop-leaf" x="556" /><use href="#scallop-leaf" x="600.5" /><use href="#scallop-leaf" x="645" />
-              <use href="#scallop-leaf" x="689.5" /><use href="#scallop-leaf" x="734" /><use href="#scallop-leaf" x="778.5" />
+              <use href="#scallop-leaf" x="22" />
+              <use href="#scallop-leaf" x="66.5" />
+              <use href="#scallop-leaf" x="111" />
+              <use href="#scallop-leaf" x="155.5" />
+              <use href="#scallop-leaf" x="200" />
+              <use href="#scallop-leaf" x="244.5" />
+              <use href="#scallop-leaf" x="289" />
+              <use href="#scallop-leaf" x="333.5" />
+              <use href="#scallop-leaf" x="378" />
+              <use href="#scallop-leaf" x="422.5" />
+              <use href="#scallop-leaf" x="467" />
+              <use href="#scallop-leaf" x="511.5" />
+              <use href="#scallop-leaf" x="556" />
+              <use href="#scallop-leaf" x="600.5" />
+              <use href="#scallop-leaf" x="645" />
+              <use href="#scallop-leaf" x="689.5" />
+              <use href="#scallop-leaf" x="734" />
+              <use href="#scallop-leaf" x="778.5" />
             </g>
           </svg>
         </div>
@@ -865,4 +886,5 @@
     <div class="fringe fringe--bottom" aria-hidden="true"></div>
   </main>
 </body>
+
 </html>
