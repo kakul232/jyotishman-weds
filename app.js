@@ -35,10 +35,10 @@ function initPetalCanvas() {
   const petals = [];
   const petalCount = 35; // optimal for smooth 60fps performance
   const petalColors = [
-    'rgba(244, 182, 193, 0.75)',
-    'rgba(235, 148, 163, 0.65)',
-    'rgba(255, 218, 224, 0.7)',
-    'rgba(224, 122, 134, 0.6)'
+    'rgba(244, 232, 214, 0.78)',
+    'rgba(225, 192, 198, 0.65)',
+    'rgba(214, 188, 134, 0.52)',
+    'rgba(248, 242, 232, 0.75)'
   ];
 
   class Petal {
@@ -160,7 +160,7 @@ function initQRCode() {
     text: currentUrl,
     width: 170,
     height: 170,
-    colorDark: '#793540',
+    colorDark: '#3e3326',
     colorLight: '#ffffff',
     correctLevel: QRCode.CorrectLevel.H
   });
@@ -181,12 +181,12 @@ function initRSVP() {
   function renderWishes(wishes) {
     if (!wishesList) return;
     wishesList.innerHTML = wishes.map(w => `
-      <div class="p-4 bg-white/75 rounded-2xl border border-rose-100 shadow-sm flex flex-col gap-1.5 transition-all hover:bg-white fade-on-scroll">
+      <div class="p-4 bg-[#fcfaf5]/90 rounded-2xl border border-[#dfd9cd] shadow-sm flex flex-col gap-1.5 transition-all hover:bg-white fade-on-scroll">
         <div class="flex justify-between items-center text-xs">
-          <span class="font-bold text-rose-800 tracking-wide font-serif-title text-base">${escapeHtml(w.name || 'Well-wisher')}</span>
-          <span class="text-rose-400 font-sans text-[11px]">${escapeHtml(w.time || 'Today')}</span>
+          <span class="font-bold text-[#7d5f24] tracking-wide font-serif-title text-base">${escapeHtml(w.name || 'Well-wisher')}</span>
+          <span class="text-[#5d6b4d] font-sans text-[11px]">${escapeHtml(w.time || 'Today')}</span>
         </div>
-        <p class="text-stone-600 text-sm italic font-sans leading-relaxed">"${escapeHtml(w.message || '')}"</p>
+        <p class="text-[#4a4138] text-sm italic font-sans leading-relaxed">"${escapeHtml(w.message || '')}"</p>
       </div>
     `).join('');
   }
@@ -407,7 +407,7 @@ function triggerConfetti() {
       particleCount: 80,
       spread: 70,
       origin: { y: 0.6 },
-      colors: ['#e07a86', '#d89f78', '#fff1f2', '#f43f5e']
+      colors: ['#c9a24b', '#e8d7b0', '#d9b5bc', '#6e7e5c']
     });
   }
 }
@@ -436,8 +436,8 @@ function initAmbientAudio() {
 
   function updateUI(playing) {
     if (playing) {
-      toggleBtn.classList.add('bg-rose-600', 'text-white', 'border-rose-600', 'shadow-rose-300', 'animate-romantic-pulse');
-      toggleBtn.classList.remove('bg-white/95', 'text-rose-600', 'border-rose-300');
+      toggleBtn.classList.add('bg-[#8f6e2e]', 'text-white', 'border-[#8f6e2e]', 'shadow-[#d9cfb8]', 'animate-romantic-pulse');
+      toggleBtn.classList.remove('bg-[#fcfaf5]/95', 'text-[#856527]', 'border-[#c7b796]');
       if (statusText) statusText.innerText = 'Now Playing: উৰুলীৰ মংগল ধ্বনি 🎶';
       if (icon) {
         icon.innerHTML = `
@@ -447,8 +447,8 @@ function initAmbientAudio() {
           </svg>`;
       }
     } else {
-      toggleBtn.classList.remove('bg-rose-600', 'text-white', 'border-rose-600', 'shadow-rose-300', 'animate-romantic-pulse');
-      toggleBtn.classList.add('bg-white/95', 'text-rose-600', 'border-rose-300');
+      toggleBtn.classList.remove('bg-[#8f6e2e]', 'text-white', 'border-[#8f6e2e]', 'shadow-[#d9cfb8]', 'animate-romantic-pulse');
+      toggleBtn.classList.add('bg-[#fcfaf5]/95', 'text-[#856527]', 'border-[#c7b796]');
       if (statusText) statusText.innerText = 'Play Wedding Biya Naam 🎶';
       if (icon) {
         icon.innerHTML = `
@@ -567,7 +567,7 @@ function initInvitationGate(audioController) {
           particleCount: 55,
           spread: 75,
           origin: { y: 0.52 },
-          colors: ['#e07a86', '#f4b6c1', '#d89f78', '#fff3ec']
+          colors: ['#c9a24b', '#e8d7b0', '#d9b5bc', '#6e7e5c']
         });
       }
       gate.classList.add('is-revealed');

@@ -55,7 +55,7 @@
 </head>
 
 <body
-  class="gate-locked relative bg-[#fffdfb] text-stone-800 antialiased selection:bg-rose-200 selection:text-rose-900">
+  class="gate-locked relative bg-[#f7f5f0] text-[#362f29] antialiased selection:bg-[#ebe1cd] selection:text-[#6e521b]">
 
   <!-- Realistic 3D Gatefold Envelope Entrance Gate (Exact Physical Envelope) -->
   <div id="invitation-gate" class="fixed inset-0 z-[60] flex flex-col items-center justify-center px-4 py-6 select-none"
@@ -175,13 +175,13 @@
   <div class="fixed bottom-4 sm:bottom-6 right-4 sm:right-6 z-50 flex items-center gap-2 sm:gap-3">
     <!-- Music Notification Bubble -->
     <div id="music-tooltip"
-      class="flex items-center gap-2 bg-white/95 border border-rose-200 shadow-lg px-3.5 py-1.5 rounded-full text-xs text-rose-700 animate-gentle-float cursor-pointer">
-      <span class="inline-block w-2 h-2 rounded-full bg-rose-500 animate-ping"></span>
+      class="flex items-center gap-2 bg-[#fcfaf5]/95 border border-[#d6ccb8] shadow-lg px-3.5 py-1.5 rounded-full text-xs text-[#7d5f24] animate-gentle-float cursor-pointer">
+      <span class="inline-block w-2 h-2 rounded-full bg-[#9d7b38] animate-ping"></span>
       <span id="music-status-text" class="font-medium">Play Wedding Music 🎵</span>
     </div>
 
     <button id="music-toggle" aria-label="Toggle romantic wedding music"
-      class="music-toggle-btn w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white/95 border-2 border-rose-300 flex items-center justify-center text-rose-600 hover:text-rose-700 shadow-xl transition-all duration-300 hover:scale-105 active:scale-95">
+      class="music-toggle-btn w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#fcfaf5]/95 border-2 border-[#c7b796] flex items-center justify-center text-[#856527] hover:text-[#694e1b] shadow-xl transition-all duration-300 hover:scale-105 active:scale-95">
       <span id="music-icon">
         <!-- Play Icon -->
         <svg class="w-6 h-6 ml-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -196,30 +196,30 @@
 
   <!-- Header Navigation -->
   <nav
-    class="fixed top-0 left-0 right-0 z-30 bg-white/80 backdrop-blur-md border-b border-rose-100/70 py-3 px-4 sm:px-6 transition-all">
+    class="fixed top-0 left-0 right-0 z-30 bg-[#faf8f3]/85 backdrop-blur-md border-b border-[#dfd9cd] py-3 px-4 sm:px-6 transition-all">
     <div class="max-w-6xl mx-auto flex justify-between items-center">
       <a href="#hero"
-        class="font-script text-2xl sm:text-3xl text-rose-700 hover:text-rose-800 transition tracking-wider">J &amp;
+        class="font-script text-2xl sm:text-3xl text-[#856527] hover:text-[#6b4f1b] transition tracking-wider">J &amp;
         N</a>
 
       <!-- Desktop Menu -->
-      <div class="hidden md:flex items-center space-x-6 text-xs uppercase tracking-widest text-stone-600 font-medium">
-        <a href="#couple" class="hover:text-rose-600 transition">The Couple</a>
-        <a href="#family" class="hover:text-rose-600 transition">Family &amp; Invitation</a>
-        <a href="#venue" class="hover:text-rose-600 transition">Venue &amp; Map</a>
-        <a href="#rsvp" class="hover:text-rose-600 transition">Send Blessings</a>
-        <a href="#qr-section"
-          class="px-3.5 py-1.5 rounded-full bg-rose-50 border border-rose-200 text-rose-700 hover:bg-rose-100 transition">Save
+      <div class="hidden md:flex items-center space-x-6 text-xs uppercase tracking-widest text-[#5c544b] font-medium">
+        <a href="#couple" class="hover:text-[#856527] transition">The Couple</a>
+        <a href="#family" class="hover:text-[#856527] transition">Family &amp; Invitation</a>
+        <a href="#venue" class="hover:text-[#856527] transition">Venue &amp; Map</a>
+        <a href="#rsvp" class="hover:text-[#856527] transition">Send Blessings</a>
+        <a href="#save-the-date"
+          class="px-3.5 py-1.5 rounded-full bg-[#f3ede0] border border-[#d4c7ac] text-[#7d5f24] hover:bg-[#ebe2cf] transition">Save
           the Date</a>
       </div>
 
       <!-- Mobile Top Quick Action -->
       <div class="flex md:hidden items-center gap-2">
         <a href="#venue"
-          class="px-2.5 py-1 rounded-full bg-stone-100 text-stone-700 text-[11px] font-medium border border-stone-200">
+          class="px-2.5 py-1 rounded-full bg-[#f2eee6] text-[#4e463d] text-[11px] font-medium border border-[#d9d2c5]">
           📍 Map
         </a>
-        <a href="#rsvp" class="px-3 py-1 rounded-full bg-rose-600 text-white text-[11px] font-semibold shadow-sm">
+        <a href="#rsvp" class="px-3 py-1 rounded-full bg-[#8f6e2e] text-white text-[11px] font-semibold shadow-sm">
           Blessings
         </a>
       </div>
@@ -228,33 +228,33 @@
 
   <!-- 1. Hero Section -->
   <header id="hero"
-    class="relative min-h-screen flex items-center justify-center pt-20 pb-16 px-4 overflow-hidden bg-gradient-to-b from-[#fff6f4] via-[#fffbf9] to-[#ffffff]">
-    <!-- Decorative Rose Ring Graphic Background -->
+    class="relative min-h-screen flex items-center justify-center pt-20 pb-16 px-4 overflow-hidden envelope-watermark-section">
+    <!-- Subtle Embossed Ring & Botanical Backdrop Accents -->
     <div
-      class="absolute w-[500px] h-[500px] rounded-full border border-rose-200/50 -top-20 -right-20 pointer-events-none animate-gentle-float">
+      class="absolute w-[500px] h-[500px] rounded-full border border-[#d6cfc2]/60 -top-20 -right-20 pointer-events-none animate-gentle-float">
     </div>
     <div
-      class="absolute w-[400px] h-[400px] rounded-full border border-rose-200/40 -bottom-20 -left-20 pointer-events-none animate-gentle-float"
+      class="absolute w-[400px] h-[400px] rounded-full border border-[#d6cfc2]/50 -bottom-20 -left-20 pointer-events-none animate-gentle-float"
       style="animation-delay: -2.5s;"></div>
 
     <div class="max-w-3xl mx-auto text-center z-10 fade-on-scroll">
-      <!-- Monogram Emblem -->
-      <div
-        class="inline-flex items-center justify-center w-20 h-20 mb-6 rounded-full bg-white border border-rose-200/80 shadow-md animate-romantic-pulse">
-        <span class="font-serif-title text-2xl font-semibold text-rose-700 tracking-tighter">J & N</span>
+      <!-- Upright Ganesha Medallion Emblem matching Envelope -->
+      <div class="inline-flex items-center justify-center w-28 h-24 sm:w-32 sm:h-28 mb-4 animate-romantic-pulse">
+        <img src="assets/envelope-medallion-upright.png" alt="Lord Ganesha Wedding Emblem"
+          class="w-full h-full object-contain drop-shadow-md" draggable="false" />
       </div>
 
       <div class="space-y-3 px-2">
-        <div class="font-serif-title text-base sm:text-lg text-rose-700 font-semibold tracking-wide">
+        <div class="font-serif-title text-base sm:text-lg text-[#856527] font-semibold tracking-wide">
           ॥ শ্রীশ্রী প্ৰজাপতয়ে নমঃ ॥
         </div>
         <h1
-          class="font-serif-title text-4xl sm:text-6xl md:text-7xl font-light tracking-wide text-stone-800 leading-tight pt-1">
+          class="font-serif-title text-4xl sm:text-6xl md:text-7xl font-light tracking-wide text-[#2d251e] leading-tight pt-1">
           Jyotishman <br class="sm:hidden">
-          <span class="font-script text-4xl sm:text-6xl md:text-7xl text-rose-500 font-normal px-2">weds</span>
+          <span class="font-script text-4xl sm:text-6xl md:text-7xl text-[#9d7b38] font-normal px-2">weds</span>
           Nitumoni
         </h1>
-        <p class="font-serif-title text-sm sm:text-base text-stone-600">
+        <p class="font-serif-title text-sm sm:text-base text-[#5c5349]">
           শ্ৰী জ্যোতিস্মান শৰ্মা (বুবা) &amp; শ্ৰীনিতুমণি শৰ্মা (জান)
         </p>
         <p class="font-script text-xl sm:text-2xl md:text-3xl text-rose-gold pt-1 sm:pt-2">Seeking your warm presence,
@@ -263,13 +263,13 @@
 
       <!-- Wedding Date Badge -->
       <div
-        class="mt-6 sm:mt-8 inline-block glass-card rounded-2xl sm:rounded-full px-5 sm:px-8 py-3 sm:py-3.5 border border-rose-200 max-w-full">
+        class="mt-6 sm:mt-8 inline-block glass-card rounded-2xl sm:rounded-full px-5 sm:px-8 py-3 sm:py-3.5 max-w-full">
         <p
-          class="text-[11px] sm:text-xs md:text-sm uppercase tracking-wide sm:tracking-[0.18em] text-stone-700 font-medium">
+          class="text-[11px] sm:text-xs md:text-sm uppercase tracking-wide sm:tracking-[0.18em] text-[#3a322a] font-medium">
           ১৯ ফাগুণ (ইং ৪ মাৰ্চ, ২০২৭) বৃহস্পতিবাৰ <span class="hidden sm:inline">•</span> <br class="sm:hidden">
           Thursday, March 4, 2027
         </p>
-        <p class="text-[10px] sm:text-[11px] text-rose-600 tracking-wider mt-1">
+        <p class="text-[10px] sm:text-[11px] text-[#5d6b4d] font-medium tracking-wider mt-1">
           খাৰজাৰা গছৰতল চ'ক, গোপাল বজাৰ, জিলাঃ নলবাৰী (অসম)
         </p>
       </div>
@@ -278,18 +278,18 @@
       <div
         class="mt-8 sm:mt-10 flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 text-xs font-semibold uppercase tracking-wider w-full max-w-xs sm:max-w-none mx-auto">
         <a href="#rsvp"
-          class="w-full sm:w-auto px-6 sm:px-8 py-3.5 rounded-full bg-rose-600 text-white shadow-lg shadow-rose-200 hover:bg-rose-700 hover:shadow-xl transition-all duration-300">
+          class="w-full sm:w-auto px-6 sm:px-8 py-3.5 rounded-full bg-[#8f6e2e] text-white shadow-lg shadow-[#d9cfb8] hover:bg-[#765a22] hover:shadow-xl transition-all duration-300">
           Send Your Blessings
         </a>
         <a href="#venue"
-          class="w-full sm:w-auto px-6 sm:px-8 py-3.5 rounded-full bg-white text-stone-700 border border-stone-200 hover:border-rose-300 hover:text-rose-600 shadow-sm transition-all duration-300">
+          class="w-full sm:w-auto px-6 sm:px-8 py-3.5 rounded-full bg-[#fcfaf5] text-[#3e352d] border border-[#cfc7b8] hover:border-[#9d7b38] hover:text-[#856527] shadow-sm transition-all duration-300">
           View Venue Map
         </a>
       </div>
 
       <!-- Scroll Indicator -->
       <div class="mt-14 animate-bounce">
-        <a href="#countdown-section" aria-label="Scroll down" class="inline-block text-rose-400 hover:text-rose-600">
+        <a href="#countdown-section" aria-label="Scroll down" class="inline-block text-[#a89469] hover:text-[#856527]">
           <svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
           </svg>
@@ -299,39 +299,39 @@
   </header>
 
   <!-- 2. Countdown Timer Section -->
-  <section id="countdown-section" class="py-16 px-4 bg-white border-y border-rose-100/80">
+  <section id="countdown-section" class="py-16 px-4 bg-[#fcfaf5] border-y border-[#dfd9cd]">
     <div class="max-w-4xl mx-auto text-center fade-on-scroll">
-      <span class="text-xs uppercase tracking-[0.3em] text-rose-600 font-semibold block mb-2">Save Our Date</span>
-      <h2 class="font-serif-title text-3xl md:text-4xl text-stone-800 mb-8">Counting Down to Our Forever</h2>
+      <span class="text-xs uppercase tracking-[0.3em] text-[#5d6b4d] font-semibold block mb-2">Save Our Date</span>
+      <h2 class="font-serif-title text-3xl md:text-4xl text-[#2d251e] mb-8">Counting Down to Our Forever</h2>
 
       <!-- Timer Grid -->
       <div class="grid grid-cols-4 gap-3 md:gap-6 max-w-xl mx-auto">
-        <div class="glass-card rounded-2xl p-4 md:p-6 text-center border-rose-100">
-          <span id="days" class="font-serif-title text-3xl md:text-5xl font-semibold text-rose-700 block">00</span>
+        <div class="glass-card rounded-2xl p-4 md:p-6 text-center">
+          <span id="days" class="font-serif-title text-3xl md:text-5xl font-semibold text-[#856527] block">00</span>
           <span
-            class="text-[10px] md:text-xs uppercase tracking-wider text-stone-500 font-medium mt-1 block">Days</span>
+            class="text-[10px] md:text-xs uppercase tracking-wider text-[#6a6157] font-medium mt-1 block">Days</span>
         </div>
-        <div class="glass-card rounded-2xl p-4 md:p-6 text-center border-rose-100">
-          <span id="hours" class="font-serif-title text-3xl md:text-5xl font-semibold text-rose-700 block">00</span>
+        <div class="glass-card rounded-2xl p-4 md:p-6 text-center">
+          <span id="hours" class="font-serif-title text-3xl md:text-5xl font-semibold text-[#856527] block">00</span>
           <span
-            class="text-[10px] md:text-xs uppercase tracking-wider text-stone-500 font-medium mt-1 block">Hours</span>
+            class="text-[10px] md:text-xs uppercase tracking-wider text-[#6a6157] font-medium mt-1 block">Hours</span>
         </div>
-        <div class="glass-card rounded-2xl p-4 md:p-6 text-center border-rose-100">
-          <span id="minutes" class="font-serif-title text-3xl md:text-5xl font-semibold text-rose-700 block">00</span>
+        <div class="glass-card rounded-2xl p-4 md:p-6 text-center">
+          <span id="minutes" class="font-serif-title text-3xl md:text-5xl font-semibold text-[#856527] block">00</span>
           <span
-            class="text-[10px] md:text-xs uppercase tracking-wider text-stone-500 font-medium mt-1 block">Mins</span>
+            class="text-[10px] md:text-xs uppercase tracking-wider text-[#6a6157] font-medium mt-1 block">Mins</span>
         </div>
-        <div class="glass-card rounded-2xl p-4 md:p-6 text-center border-rose-100">
-          <span id="seconds" class="font-serif-title text-3xl md:text-5xl font-semibold text-rose-700 block">00</span>
+        <div class="glass-card rounded-2xl p-4 md:p-6 text-center">
+          <span id="seconds" class="font-serif-title text-3xl md:text-5xl font-semibold text-[#856527] block">00</span>
           <span
-            class="text-[10px] md:text-xs uppercase tracking-wider text-stone-500 font-medium mt-1 block">Secs</span>
+            class="text-[10px] md:text-xs uppercase tracking-wider text-[#6a6157] font-medium mt-1 block">Secs</span>
         </div>
       </div>
 
       <!-- Save The Date Action Button in Countdown Section -->
       <div class="mt-8">
         <a href="save-the-date.ics" download="jyotishman-nitumoni-wedding.ics"
-          class="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-rose-600 text-white text-xs font-semibold uppercase tracking-wider hover:bg-rose-700 transition shadow-lg shadow-rose-200">
+          class="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-[#8f6e2e] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#765a22] transition shadow-lg shadow-[#d9cfb8]">
           <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
               d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
@@ -343,43 +343,43 @@
   </section>
 
   <!-- 3. The Couple Section (Groom's Side Perspective) -->
-  <section id="couple" class="py-24 px-4 bg-[#fffaf8]">
+  <section id="couple" class="py-24 px-4 envelope-watermark-section">
     <div class="max-w-5xl mx-auto">
       <div class="text-center mb-16 fade-on-scroll">
-        <span class="font-script text-3xl text-rose-500">The Blessed Union</span>
-        <h2 class="font-serif-title text-4xl md:text-5xl text-stone-800 mt-1">Our Groom & His Bride</h2>
-        <p class="text-stone-500 text-sm mt-2">Inviting you to celebrate Jyotishman's new chapter as he welcomes
+        <span class="font-script text-3xl text-[#9d7b38]">The Blessed Union</span>
+        <h2 class="font-serif-title text-4xl md:text-5xl text-[#2d251e] mt-1">Our Groom &amp; His Bride</h2>
+        <p class="text-[#665e55] text-sm mt-2">Inviting you to celebrate Jyotishman's new chapter as he welcomes
           Nitumoni into his life</p>
-        <div class="w-20 h-0.5 bg-rose-300 mx-auto mt-4 rounded-full"></div>
+        <div class="w-20 h-0.5 bg-[#c5b593] mx-auto mt-4 rounded-full"></div>
       </div>
 
       <div class="grid md:grid-cols-2 gap-12 lg:gap-16 items-center">
         <!-- Groom Card -->
         <div
-          class="glass-card rounded-3xl p-8 text-center relative border border-rose-200/80 shadow-lg fade-on-scroll ring-2 ring-rose-300/40">
-          <div class="relative w-44 h-44 mx-auto mb-6 rounded-full overflow-hidden border-4 border-rose-300 shadow-md">
+          class="glass-card rounded-3xl p-8 text-center relative shadow-lg fade-on-scroll ring-1 ring-[#c8b895]/60">
+          <div class="relative w-44 h-44 mx-auto mb-6 rounded-full overflow-hidden border-4 border-[#cbb88d] shadow-md">
             <!-- Groom portrait -->
             <img src="assets/groom-jyotishman.jpg" alt="Jyotishman Sharma - The Groom"
               class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
           </div>
-          <span class="text-xs uppercase tracking-[0.25em] text-rose-600 font-semibold">Our Groom (দৰা)</span>
-          <h3 class="font-serif-title text-3xl text-stone-800 font-semibold mt-1">শ্ৰী জ্যোতিস্মান শৰ্মা (বুবা)</h3>
-          <p class="text-stone-600 text-sm mt-3 leading-relaxed font-light">
+          <span class="text-xs uppercase tracking-[0.25em] text-[#5d6b4d] font-semibold">Our Groom (দৰা)</span>
+          <h3 class="font-serif-title text-3xl text-[#2d251e] font-semibold mt-1">শ্ৰী জ্যোতিস্মান শৰ্মা (বুবা)</h3>
+          <p class="text-[#5c5349] text-sm mt-3 leading-relaxed font-light">
             "With immense joy and gratitude, we warmly welcome all our dear family, friends, and well-wishers to grace
             this sacred union with your blessings."
           </p>
         </div>
 
         <!-- Bride Card -->
-        <div class="glass-card rounded-3xl p-8 text-center relative border border-rose-200/80 shadow-lg fade-on-scroll">
+        <div class="glass-card rounded-3xl p-8 text-center relative shadow-lg fade-on-scroll ring-1 ring-[#c8b895]/60">
           <div
-            class="relative w-44 h-44 mx-auto mb-6 rounded-full overflow-hidden border-4 border-rose-200/80 shadow-md">
+            class="relative w-44 h-44 mx-auto mb-6 rounded-full overflow-hidden border-4 border-[#d6ccb8] shadow-md">
             <img src="assets/bride-nitumoni.jpg" alt="Nitumoni Sharma - The Bride"
               class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
           </div>
-          <span class="text-xs uppercase tracking-[0.25em] text-rose-600 font-semibold">The Bride (কইনা)</span>
-          <h3 class="font-serif-title text-3xl text-stone-800 font-semibold mt-1">শ্ৰীনিতুমণি শৰ্মা (জান)</h3>
-          <p class="text-stone-600 text-sm mt-3 leading-relaxed font-light">
+          <span class="text-xs uppercase tracking-[0.25em] text-[#5d6b4d] font-semibold">The Bride (কইনা)</span>
+          <h3 class="font-serif-title text-3xl text-[#2d251e] font-semibold mt-1">শ্ৰীনিতুমণি শৰ্মা (জান)</h3>
+          <p class="text-[#5c5349] text-sm mt-3 leading-relaxed font-light">
             Daughter of Sri Suresh Sharma &amp; Smt. Nirmali Sharma (Hajo), stepping into our hearts and family as we
             embark on this sacred journey.
           </p>
@@ -389,28 +389,28 @@
   </section>
 
   <!-- 4. Family & Formal Invitation (বিনয়াবনত পৰিয়ালবৰ্গ) -->
-  <section id="family" class="py-24 px-4 bg-white border-t border-rose-100">
+  <section id="family" class="py-24 px-4 bg-[#fcfaf5] border-t border-[#dfd9cd]">
     <div class="max-w-4xl mx-auto">
       <div class="text-center mb-12 fade-on-scroll">
-        <span class="font-serif-title text-xl text-rose-600 block mb-1">॥ শ্রীশ্রী প্ৰজাপতয়ে নমঃ ॥</span>
-        <h2 class="font-serif-title text-4xl md:text-5xl text-stone-800 mt-1">বিনয়াবনত পৰিয়ালবৰ্গ</h2>
-        <div class="w-20 h-0.5 bg-rose-300 mx-auto mt-4 rounded-full"></div>
+        <span class="font-serif-title text-xl text-[#856527] block mb-1">॥ শ্রীশ্রী প্ৰজাপতয়ে নমঃ ॥</span>
+        <h2 class="font-serif-title text-4xl md:text-5xl text-[#2d251e] mt-1">বিনয়াবনত পৰিয়ালবৰ্গ</h2>
+        <div class="w-20 h-0.5 bg-[#c5b593] mx-auto mt-4 rounded-full"></div>
       </div>
 
       <!-- Formal Letter Style Card -->
       <div
-        class="glass-card rounded-3xl p-8 md:p-12 border border-rose-200/90 shadow-xl fade-on-scroll relative overflow-hidden bg-white/85">
-        <div class="absolute -top-12 -right-12 w-36 h-36 bg-rose-100/50 rounded-full pointer-events-none"></div>
+        class="glass-card rounded-3xl p-8 md:p-12 shadow-xl fade-on-scroll relative overflow-hidden">
+        <div class="absolute -top-12 -right-12 w-36 h-36 bg-[#ece4d2]/55 rounded-full pointer-events-none"></div>
 
         <!-- Invitation Prose in Assamese -->
         <div
-          class="text-stone-700 text-sm md:text-base leading-relaxed space-y-4 font-light text-justify border-b border-rose-100 pb-8">
-          <p class="font-medium text-stone-800">সবিনয় নিবেদন,</p>
+          class="text-[#4a4138] text-sm md:text-base leading-relaxed space-y-4 font-light text-justify border-b border-[#e2dcd0] pb-8">
+          <p class="font-medium text-[#2d251e]">সবিনয় নিবেদন,</p>
           <p>
-            অহা <strong class="text-rose-800 font-semibold">১৯ ফাগুণ মাহৰ ১৯ তাৰিখ (ইং ৪ মাৰ্চ, ২০২৭)
+            অহা <strong class="text-[#7d5f24] font-semibold">১৯ ফাগুণ মাহৰ ১৯ তাৰিখ (ইং ৪ মাৰ্চ, ২০২৭)
               বৃহস্পতিবাৰে</strong> আমাৰ কনিষ্ঠ নাতি / ল'ৰা / ভতিজা / ভাইটি / দাদা <strong
-              class="text-rose-800 font-semibold">শ্ৰী জ্যোতিস্মান শৰ্মা (বুবা)</strong>ৰ হাজো নিবাসী শ্ৰীযুত সুৰেশ
-            শৰ্মা আৰু শ্ৰীযুতা নিৰ্মালী শৰ্মাৰ জ্যেষ্ঠা কন্যা <strong class="text-rose-800 font-semibold">শ্ৰীনিতুমণি
+              class="text-[#7d5f24] font-semibold">শ্ৰী জ্যোতিস্মান শৰ্মা (বুবা)</strong>ৰ হাজো নিবাসী শ্ৰীযুত সুৰেশ
+            শৰ্মা আৰু শ্ৰীযুতা নিৰ্মালী শৰ্মাৰ জ্যেষ্ঠা কন্যা <strong class="text-[#7d5f24] font-semibold">শ্ৰীনিতুমণি
               শৰ্মা (জান)</strong>ৰ লগত শুভ-বিবাহৰ দিন ধাৰ্য্য কৰা হৈছে।
           </p>
           <p>
@@ -423,72 +423,72 @@
         <div class="mt-8">
           <div class="text-center mb-6">
             <span
-              class="inline-block px-4 py-1.5 rounded-full bg-rose-50 border border-rose-200 text-rose-800 font-semibold text-xs tracking-wider uppercase">
+              class="inline-block px-4 py-1.5 rounded-full bg-[#f3ede0] border border-[#d4c7ac] text-[#7d5f24] font-semibold text-xs tracking-wider uppercase">
               বিনয়াবনত
             </span>
-            <p class="font-serif-title text-2xl font-bold text-rose-800 mt-3">শ্ৰীভাৰতী প্ৰীয়া দেৱী (আইতা)</p>
+            <p class="font-serif-title text-2xl font-bold text-[#7d5f24] mt-3">শ্ৰীভাৰতী প্ৰীয়া দেৱী (আইতা)</p>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 text-sm text-stone-700 pt-2">
-            <div class="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/80">
-              <span class="font-medium text-stone-800">শ্ৰী দিলীপ কুমাৰ শৰ্মা</span>
-              <span class="text-xs text-rose-600 font-medium">(দেউতা)</span>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 text-sm text-[#4a4138] pt-2">
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#f9f7f2] border border-[#e3ddd0]">
+              <span class="font-medium text-[#2d251e]">শ্ৰী দিলীপ কুমাৰ শৰ্মা</span>
+              <span class="text-xs text-[#5d6b4d] font-medium">(দেউতা)</span>
             </div>
-            <div class="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/80">
-              <span class="font-medium text-stone-800">শ্ৰী মৃণালিনী দেৱী</span>
-              <span class="text-xs text-rose-600 font-medium">(মা)</span>
-            </div>
-
-            <div class="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/80">
-              <span class="font-medium text-stone-800">শ্ৰী কাকুল শৰ্মা</span>
-              <span class="text-xs text-rose-600 font-medium">(দাদা)</span>
-            </div>
-            <div class="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/80">
-              <span class="font-medium text-stone-800">শ্ৰী বৰ্ণিতা শৰ্মা</span>
-              <span class="text-xs text-rose-600 font-medium">(বৌ)</span>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#f9f7f2] border border-[#e3ddd0]">
+              <span class="font-medium text-[#2d251e]">শ্ৰী মৃণালিনী দেৱী</span>
+              <span class="text-xs text-[#5d6b4d] font-medium">(মা)</span>
             </div>
 
-            <div class="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/80">
-              <span class="font-medium text-stone-800">শ্ৰী প্রদীপ শৰ্মা</span>
-              <span class="text-xs text-rose-600 font-medium">(খুড়া)</span>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#f9f7f2] border border-[#e3ddd0]">
+              <span class="font-medium text-[#2d251e]">শ্ৰী কাকুল শৰ্মা</span>
+              <span class="text-xs text-[#5d6b4d] font-medium">(দাদা)</span>
             </div>
-            <div class="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/80">
-              <span class="font-medium text-stone-800">শ্ৰী নিবেদিতা শৰ্মা</span>
-              <span class="text-xs text-rose-600 font-medium">(খুড়ী)</span>
-            </div>
-
-            <div class="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/80">
-              <span class="font-medium text-stone-800">শ্ৰী মনোজ শৰ্মা</span>
-              <span class="text-xs text-rose-600 font-medium">(খুড়া)</span>
-            </div>
-            <div class="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/80">
-              <span class="font-medium text-stone-800">শ্ৰী গীতাঞ্জলী দেৱী</span>
-              <span class="text-xs text-rose-600 font-medium">(খুড়ী)</span>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#f9f7f2] border border-[#e3ddd0]">
+              <span class="font-medium text-[#2d251e]">শ্ৰী বৰ্ণিতা শৰ্মা</span>
+              <span class="text-xs text-[#5d6b4d] font-medium">(বৌ)</span>
             </div>
 
-            <div class="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/80">
-              <span class="font-medium text-stone-800">শ্ৰী নিৰেণ শৰ্মা</span>
-              <span class="text-xs text-rose-600 font-medium">(খুড়া)</span>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#f9f7f2] border border-[#e3ddd0]">
+              <span class="font-medium text-[#2d251e]">শ্ৰী প্রদীপ শৰ্মা</span>
+              <span class="text-xs text-[#5d6b4d] font-medium">(খুড়া)</span>
             </div>
-            <div class="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/80">
-              <span class="font-medium text-stone-800">শ্ৰী চপলা চক্ৰৱৰ্ত্তী</span>
-              <span class="text-xs text-rose-600 font-medium">(খুড়ী)</span>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#f9f7f2] border border-[#e3ddd0]">
+              <span class="font-medium text-[#2d251e]">শ্ৰী নিবেদিতা শৰ্মা</span>
+              <span class="text-xs text-[#5d6b4d] font-medium">(খুড়ী)</span>
             </div>
 
-            <div class="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/80">
-              <span class="font-medium text-stone-800">শ্ৰী প্ৰণৱ শৰ্মা</span>
-              <span class="text-xs text-rose-600 font-medium">(খুড়া)</span>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#f9f7f2] border border-[#e3ddd0]">
+              <span class="font-medium text-[#2d251e]">শ্ৰী মনোজ শৰ্মা</span>
+              <span class="text-xs text-[#5d6b4d] font-medium">(খুড়া)</span>
             </div>
-            <div class="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/80">
-              <span class="font-medium text-stone-800">শ্ৰী জোনালী দেৱী</span>
-              <span class="text-xs text-rose-600 font-medium">(খুড়ী)</span>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#f9f7f2] border border-[#e3ddd0]">
+              <span class="font-medium text-[#2d251e]">শ্ৰী গীতাঞ্জলী দেৱী</span>
+              <span class="text-xs text-[#5d6b4d] font-medium">(খুড়ী)</span>
+            </div>
+
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#f9f7f2] border border-[#e3ddd0]">
+              <span class="font-medium text-[#2d251e]">শ্ৰী নিৰেণ শৰ্মা</span>
+              <span class="text-xs text-[#5d6b4d] font-medium">(খুড়া)</span>
+            </div>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#f9f7f2] border border-[#e3ddd0]">
+              <span class="font-medium text-[#2d251e]">শ্ৰী চপলা চক্ৰৱৰ্ত্তী</span>
+              <span class="text-xs text-[#5d6b4d] font-medium">(খুড়ী)</span>
+            </div>
+
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#f9f7f2] border border-[#e3ddd0]">
+              <span class="font-medium text-[#2d251e]">শ্ৰী প্ৰণৱ শৰ্মা</span>
+              <span class="text-xs text-[#5d6b4d] font-medium">(খুড়া)</span>
+            </div>
+            <div class="flex items-center justify-between p-2.5 rounded-xl bg-[#f9f7f2] border border-[#e3ddd0]">
+              <span class="font-medium text-[#2d251e]">শ্ৰী জোনালী দেৱী</span>
+              <span class="text-xs text-[#5d6b4d] font-medium">(খুড়ী)</span>
             </div>
           </div>
 
           <!-- Brothers & Sisters (ভাইটি-ভন্টি) -->
-          <div class="mt-8 p-4 rounded-2xl bg-rose-50/70 border border-rose-100 text-center">
-            <span class="text-xs font-semibold uppercase tracking-wider text-rose-700 block mb-1">ভাইটি-ভন্টিঃ</span>
-            <p class="text-sm text-stone-800 font-medium leading-relaxed">
+          <div class="mt-8 p-4 rounded-2xl bg-[#f4efe4] border border-[#dfd5c0] text-center">
+            <span class="text-xs font-semibold uppercase tracking-wider text-[#7d5f24] block mb-1">ভাইটি-ভন্টিঃ</span>
+            <p class="text-sm text-[#362f29] font-medium leading-relaxed">
               মায়াশ্ৰী, হিমাশ্রী, অভিজিৎ, প্রিয়াশ্রী, মেঘাশ্রী, প্রত্যুষ, দিব্যাশ্রী
             </p>
           </div>
@@ -498,22 +498,22 @@
   </section>
 
   <!-- 5. Venue & Google Maps Section -->
-  <section id="venue" class="py-24 px-4 bg-[#fff9f8]">
+  <section id="venue" class="py-24 px-4 envelope-watermark-section border-t border-[#dfd9cd]">
     <div class="max-w-5xl mx-auto">
       <div class="text-center mb-14 fade-on-scroll">
-        <span class="font-script text-3xl text-rose-500">Destination</span>
-        <h2 class="font-serif-title text-4xl md:text-5xl text-stone-800 mt-1">বিবাহস্থলী (Wedding Venue)</h2>
-        <p class="text-stone-500 text-sm mt-2">নিজ-বাসভৱন • আপোনালোক সকলোৰে উপস্থিতি একান্তই কাম্য</p>
-        <div class="w-20 h-0.5 bg-rose-300 mx-auto mt-4 rounded-full"></div>
+        <span class="font-script text-3xl text-[#9d7b38]">Destination</span>
+        <h2 class="font-serif-title text-4xl md:text-5xl text-[#2d251e] mt-1">বিবাহস্থলী (Wedding Venue)</h2>
+        <p class="text-[#665e55] text-sm mt-2">নিজ-বাসভৱন • আপোনালোক সকলোৰে উপস্থিতি একান্তই কাম্য</p>
+        <div class="w-20 h-0.5 bg-[#c5b593] mx-auto mt-4 rounded-full"></div>
       </div>
 
       <div class="grid lg:grid-cols-3 gap-8 items-stretch">
         <!-- Venue Details Card -->
         <div
-          class="glass-card rounded-3xl p-8 flex flex-col justify-between border-rose-200/90 shadow-md fade-on-scroll">
+          class="glass-card rounded-3xl p-8 flex flex-col justify-between shadow-md fade-on-scroll">
           <div>
             <div
-              class="w-12 h-12 rounded-2xl bg-rose-50 border border-rose-200 flex items-center justify-center text-rose-600 mb-6">
+              class="w-12 h-12 rounded-2xl bg-[#f3ede0] border border-[#d6cab2] flex items-center justify-center text-[#856527] mb-6">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
                   d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -521,29 +521,29 @@
                   d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
               </svg>
             </div>
-            <span class="text-xs uppercase tracking-widest text-rose-600 font-semibold">বিবাহস্থলী / Venue</span>
-            <h3 class="font-serif-title text-3xl text-stone-800 font-semibold mt-1">নিজ-বাসভৱন</h3>
-            <p class="text-stone-700 text-sm mt-3 leading-relaxed font-medium">
+            <span class="text-xs uppercase tracking-widest text-[#5d6b4d] font-semibold">বিবাহস্থলী / Venue</span>
+            <h3 class="font-serif-title text-3xl text-[#2d251e] font-semibold mt-1">নিজ-বাসভৱন</h3>
+            <p class="text-[#4a4138] text-sm mt-3 leading-relaxed font-medium">
               খাৰজাৰা গছৰতল চ'ক, গোপাল বজাৰ<br>
               জিলাঃ নলবাৰী (অসম) — 781353
             </p>
-            <p class="text-stone-500 text-xs mt-1">
+            <p class="text-[#6a6157] text-xs mt-1">
               Kharjara Gosortol Chowk, Gopal Bazar, Dist: Nalbari (Assam)
             </p>
 
             <!-- Contact Numbers from Card -->
-            <div class="mt-6 pt-6 border-t border-rose-100 text-xs space-y-2.5 text-stone-600">
-              <p class="font-semibold text-rose-800 flex items-center gap-1.5">
+            <div class="mt-6 pt-6 border-t border-[#e2dcd0] text-xs space-y-2.5 text-[#5c5349]">
+              <p class="font-semibold text-[#7d5f24] flex items-center gap-1.5">
                 📞 <strong>দূৰভাষ (Contact):</strong>
               </p>
-              <div class="flex flex-col gap-1 pl-5 text-stone-700 font-mono text-xs">
-                <a href="tel:9859476583" class="hover:text-rose-600 transition">9859476583 (৯৮৫৯৪৭৬৫৮৩)</a>
-                <a href="tel:8876569911" class="hover:text-rose-600 transition">8876569911 (৮৮৭৬৫৬৯৯১১)</a>
-                <a href="tel:9871229599" class="hover:text-rose-600 transition">9871229599 (৯৮৭১২২৯৫৯৯)</a>
+              <div class="flex flex-col gap-1 pl-5 text-[#362f29] font-mono text-xs">
+                <a href="tel:9859476583" class="hover:text-[#856527] transition">9859476583 (৯৮৫৯৪৭৬৫৮৩)</a>
+                <a href="tel:8876569911" class="hover:text-[#856527] transition">8876569911 (৮৮৭৬৫৬৯৯১১)</a>
+                <a href="tel:9871229599" class="hover:text-[#856527] transition">9871229599 (৯৮৭১২২৯৫৯৯)</a>
               </div>
             </div>
 
-            <div class="mt-4 pt-4 border-t border-rose-100 text-xs space-y-1.5 text-stone-500">
+            <div class="mt-4 pt-4 border-t border-[#e2dcd0] text-xs space-y-1.5 text-[#665e55]">
               <p>🚗 <strong>Parking:</strong> Guest parking available at venue</p>
               <p>🚆 <strong>Nearest Station:</strong> Nalbari Railway Station (~5 mins)</p>
             </div>
@@ -552,7 +552,7 @@
           <div class="mt-8 pt-4">
             <!-- Google Maps Direct Navigate Link -->
             <a href="https://maps.app.goo.gl/zswNjEAvXApxss8F6" target="_blank" rel="noopener noreferrer"
-              class="w-full inline-flex items-center justify-center gap-2 py-3 px-6 rounded-full bg-rose-600 text-white font-medium text-xs uppercase tracking-wider shadow-md hover:bg-rose-700 transition">
+              class="w-full inline-flex items-center justify-center gap-2 py-3 px-6 rounded-full bg-[#8f6e2e] text-white font-medium text-xs uppercase tracking-wider shadow-md hover:bg-[#765a22] transition">
               <span>Open in Google Maps</span>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -564,7 +564,7 @@
 
         <!-- Embedded Interactive Google Map -->
         <div
-          class="lg:col-span-2 rounded-3xl overflow-hidden shadow-lg border border-rose-200 min-h-[380px] fade-on-scroll">
+          class="lg:col-span-2 rounded-3xl overflow-hidden shadow-lg border border-[#d6cfc2] min-h-[380px] fade-on-scroll">
           <iframe src="https://maps.google.com/maps?q=26.433789,91.4251556&hl=en&z=17&output=embed" width="100%"
             height="100%" style="border:0; min-height: 400px;" allowfullscreen="" loading="lazy"
             referrerpolicy="no-referrer-when-downgrade" title="Wedding Venue Google Maps Location">
@@ -575,19 +575,19 @@
   </section>
 
   <!-- 5. Blessings & Wishes Section -->
-  <section id="rsvp" class="py-24 px-4 bg-gradient-to-b from-[#fffbf9] to-[#fff4f2]">
+  <section id="rsvp" class="py-24 px-4 bg-[#f4f1ea] border-t border-[#dfd9cd]">
     <div class="max-w-4xl mx-auto">
       <div class="text-center mb-14 fade-on-scroll">
-        <span class="font-script text-3xl text-rose-500">Love & Blessings</span>
-        <h2 class="font-serif-title text-4xl md:text-5xl text-stone-800 mt-1">Bless The Couple</h2>
-        <p class="text-stone-500 text-sm mt-2">Send your heartfelt love, wishes and blessings for Jyotishman &amp;
+        <span class="font-script text-3xl text-[#9d7b38]">Love &amp; Blessings</span>
+        <h2 class="font-serif-title text-4xl md:text-5xl text-[#2d251e] mt-1">Bless The Couple</h2>
+        <p class="text-[#665e55] text-sm mt-2">Send your heartfelt love, wishes and blessings for Jyotishman &amp;
           Nitumoni (আশীৰ্বাদ)</p>
-        <div class="w-20 h-0.5 bg-rose-300 mx-auto mt-4 rounded-full"></div>
+        <div class="w-20 h-0.5 bg-[#c5b593] mx-auto mt-4 rounded-full"></div>
       </div>
 
       <div class="grid md:grid-cols-2 gap-10 items-start">
         <!-- Wishes Form Card -->
-        <div class="glass-card rounded-3xl p-8 border-rose-200 shadow-xl fade-on-scroll">
+        <div class="glass-card rounded-3xl p-8 shadow-xl fade-on-scroll">
           <form id="rsvp-form" class="space-y-5">
             <!-- Invisible Honeypot Anti-Spam Field for Bot Trapping -->
             <div class="hidden" aria-hidden="true" style="display:none;">
@@ -598,25 +598,25 @@
             <!-- Name Input (Standard, no min restriction) -->
             <div>
               <label for="rsvp-name"
-                class="block text-xs font-semibold uppercase tracking-wider text-stone-700 mb-1.5">Your Name *</label>
+                class="block text-xs font-semibold uppercase tracking-wider text-[#3a322a] mb-1.5">Your Name *</label>
               <input type="text" id="rsvp-name" required placeholder="e.g. Priyabrat Sharma"
-                class="w-full px-4 py-3 rounded-xl border border-rose-200 focus:outline-none focus:ring-2 focus:ring-rose-400 text-sm bg-white/90 transition">
+                class="w-full px-4 py-3 rounded-xl border border-[#d6cfc2] focus:outline-none focus:ring-2 focus:ring-[#b5944d] text-sm bg-white/95 transition">
             </div>
 
             <!-- Message / Wishes Input (Min 10 chars, no max) -->
             <div>
               <div class="flex justify-between items-center mb-1.5">
                 <label for="rsvp-message"
-                  class="block text-xs font-semibold uppercase tracking-wider text-stone-700">Your Blessings *</label>
+                  class="block text-xs font-semibold uppercase tracking-wider text-[#3a322a] ">Your Blessings *</label>
                 <span id="msg-counter" class="text-[11px] font-mono text-stone-400">Min 10 chars</span>
               </div>
               <textarea id="rsvp-message" required minlength="10" rows="3"
                 placeholder="Write your heartfelt blessing and warm wishes for Jyotishman & Nitumoni..."
-                class="w-full px-4 py-3 rounded-xl border border-rose-200 focus:outline-none focus:ring-2 focus:ring-rose-400 text-sm bg-white/90 transition"></textarea>
+                class="w-full px-4 py-3 rounded-xl border border-[#d6cfc2] focus:outline-none focus:ring-2 focus:ring-[#b5944d] text-sm bg-white/95 transition"></textarea>
             </div>
 
             <button type="submit" id="submit-wish-btn"
-              class="w-full py-3.5 rounded-full bg-rose-600 text-white font-semibold text-xs uppercase tracking-widest hover:bg-rose-700 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg shadow-rose-200 transition-all duration-300">
+              class="w-full py-3.5 rounded-full bg-[#8f6e2e] text-white font-semibold text-xs uppercase tracking-widest hover:bg-[#765a22] disabled:opacity-50 disabled:cursor-not-allowed shadow-lg shadow-[#d9cfb8] transition-all duration-300">
               Send Your Blessings
             </button>
           </form>
@@ -624,9 +624,9 @@
 
         <!-- Live Blessings Guestbook Wall -->
         <div class="space-y-4 fade-on-scroll">
-          <div class="flex items-center justify-between pb-2 border-b border-rose-200">
-            <h3 class="font-serif-title text-2xl text-stone-800 font-semibold">Guestbook Blessings</h3>
-            <span class="text-xs text-rose-600 font-semibold uppercase tracking-wider">Recent Wishes</span>
+          <div class="flex items-center justify-between pb-2 border-b border-[#d6cfc2]">
+            <h3 class="font-serif-title text-2xl text-[#2d251e] font-semibold">Guestbook Blessings</h3>
+            <span class="text-xs text-[#5d6b4d] font-semibold uppercase tracking-wider">Recent Wishes</span>
           </div>
 
           <div id="wishes-container" class="space-y-3 max-h-[380px] overflow-y-auto pr-1">
@@ -638,21 +638,21 @@
   </section>
 
   <!-- 6. Save The Date Section -->
-  <section id="save-the-date" class="py-20 px-4 bg-white border-y border-rose-100">
+  <section id="save-the-date" class="py-20 px-4 bg-[#fcfaf5] border-y border-[#dfd9cd]">
     <div class="max-w-3xl mx-auto text-center fade-on-scroll">
       <div
-        class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-rose-50 border border-rose-200 text-rose-600 mb-4 animate-romantic-pulse">
+        class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-[#f3ede0] border border-[#d4c7ac] text-[#856527] mb-4 animate-romantic-pulse">
         <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
             d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
         </svg>
       </div>
 
-      <span class="text-xs uppercase tracking-[0.3em] text-rose-600 font-semibold block">Mark Your Calendar</span>
-      <h2 class="font-serif-title text-3xl md:text-5xl text-stone-800 mt-1 mb-2">Save Our Date</h2>
+      <span class="text-xs uppercase tracking-[0.3em] text-[#5d6b4d] font-semibold block">Mark Your Calendar</span>
+      <h2 class="font-serif-title text-3xl md:text-5xl text-[#2d251e] mt-1 mb-2">Save Our Date</h2>
       <p class="font-script text-2xl text-rose-gold mb-3">Thursday, March 4, 2027 • ১৯ ফাগুণ, ২০২৭</p>
 
-      <p class="text-stone-600 text-sm max-w-md mx-auto mb-8 font-light leading-relaxed">
+      <p class="text-[#5c5349] text-sm max-w-md mx-auto mb-8 font-light leading-relaxed">
         We would be honoured by your presence and blessings on our auspicious wedding day. Tap below to save the date
         directly to your personal calendar!
       </p>
@@ -660,7 +660,7 @@
       <!-- Save The Date Action Button -->
       <div>
         <a href="save-the-date.ics" download="jyotishman-nitumoni-wedding.ics"
-          class="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-rose-600 text-white text-xs font-semibold uppercase tracking-wider hover:bg-rose-700 transition shadow-lg shadow-rose-200">
+          class="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-[#8f6e2e] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#765a22] transition shadow-lg shadow-[#d9cfb8]">
           <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
               d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
@@ -674,33 +674,33 @@
   <!-- Blessings Confirmation Success Modal -->
   <div id="rsvp-success"
     class="fixed inset-0 z-50 bg-stone-900/60 backdrop-blur-sm hidden items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-sm w-full p-8 text-center shadow-2xl border border-rose-100">
+    <div class="bg-[#fcfaf5] rounded-3xl max-w-sm w-full p-8 text-center shadow-2xl border border-[#d6cfc2]">
       <div
-        class="w-16 h-16 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center mx-auto mb-4 text-3xl">
-        🌸
+        class="w-16 h-16 rounded-full bg-[#f3ede0] text-[#856527] border border-[#d4c7ac] flex items-center justify-center mx-auto mb-4 text-3xl">
+        🪷
       </div>
-      <h3 class="font-serif-title text-3xl text-stone-800 font-semibold">Thank You!</h3>
-      <p class="text-stone-600 text-sm mt-2 font-light leading-relaxed">
+      <h3 class="font-serif-title text-3xl text-[#2d251e] font-semibold">Thank You!</h3>
+      <p class="text-[#5c5349] text-sm mt-2 font-light leading-relaxed">
         Your warm blessings have been received with heartfelt love and gratitude. We look forward to welcoming you to
         our celebrations!
       </p>
-      <p class="text-rose-700 text-xs font-serif-title italic mt-2">
+      <p class="text-[#7d5f24] text-xs font-serif-title italic mt-2">
         আপোনাৰ আন্তৰিক আশীৰ্বাদৰ বাবে বহুত বহুত ধন্যবাদ।
       </p>
       <button onclick="closeSuccessModal()"
-        class="mt-6 px-8 py-2.5 rounded-full bg-rose-600 text-white text-xs uppercase font-semibold tracking-wider hover:bg-rose-700 transition">
+        class="mt-6 px-8 py-2.5 rounded-full bg-[#8f6e2e] text-white text-xs uppercase font-semibold tracking-wider hover:bg-[#765a22] transition">
         Close
       </button>
     </div>
   </div>
 
   <!-- 8. Footer -->
-  <footer class="py-16 px-4 bg-white text-center border-t border-rose-100">
+  <footer class="py-16 px-4 bg-[#f4f1ea] text-center border-t border-[#dfd9cd]">
     <div class="max-w-xl mx-auto space-y-4">
-      <div class="font-script text-4xl text-rose-600">Jyotishman & Nitumoni</div>
-      <p class="font-serif-title text-lg text-stone-700 italic">"Love does not consist in gazing at each other, but in
+      <div class="font-script text-4xl text-[#856527]">Jyotishman &amp; Nitumoni</div>
+      <p class="font-serif-title text-lg text-[#4a4138] italic">"Love does not consist in gazing at each other, but in
         looking outward together in the same direction."</p>
-      <p class="text-[11px] uppercase tracking-widest text-stone-400 pt-4">#JyotishmanWedsNitumoni • 2027</p>
+      <p class="text-[11px] uppercase tracking-widest text-[#887f74] pt-4">#JyotishmanWedsNitumoni • 2027</p>
     </div>
   </footer>
 
